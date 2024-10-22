@@ -1,0 +1,4 @@
+1. **Implementar un sistema de recompensas** que motive a los estudiantes a mejorar su desempeño académico y participar en actividades comunitarias con el fin de obtener incentivos digitales.
+2. **Desarrollar una plataforma digital** que permita a los estudiantes gestionar y visualizar sus loghros y recompensas de manera accesible y eficiente.
+3. **Fomentar la colaboración entre estudiantes y empresas locales**, creando sinérgias que permitan la aplicación práctica de conocimientos y el crecimiento personal de los participantes.
+4. **Promover la participación comunitaria**, estableciando un entorno en el que las acciones positivas y el compromiso con la sociedad sean reconocidos y recompensados.
