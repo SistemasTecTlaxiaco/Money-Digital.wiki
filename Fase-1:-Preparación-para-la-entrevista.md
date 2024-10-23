@@ -2,10 +2,10 @@
 
 **1.1 Grupo de Participantes**
 
-**Estudiantes del grupo 5BS:** Aquellos que estarán directamente involucrados en la utilización del sistema de recompensas, tanto en términos de participación en actividades como de canje de recompensas.
-Docentes y Administradores del Instituto Tecnológico de Tlaxiaco: Personal académico que gestionará las tareas y actividades que otorgarán recompensas a los estudiantes.
+**Estudiantes del grupo 5BS:** Son aquellos alumnos  que estarán directamente involucrados en la utilización del sistema de recompensas, tanto en términos de participación de las actividades como de canjeo de recompensas.
+Docentes y Administradores del Instituto Tecnológico de Tlaxiaco: Es el Personal académico que gestionará las tareas y actividades que otorgarán recompensas a los estudiantes.
 
-**Empresas Locales:** Entidades que podrían ofrecer recompensas como incentivos a los estudiantes por su participación en actividades académicas y comunitarias.
+**Empresas Locales:** Son las entidades que podrían ofrecer recompensas como incentivos a los estudiantes por su participación en actividades académicas y comunitarias.
 
 **1.2 Contexto del Sistema**
 
