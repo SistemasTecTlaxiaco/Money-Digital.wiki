@@ -24,6 +24,7 @@ El Sistema de Recompensas Estudiantiles busca motivar a los estudiantes del grup
 ¿Qué dificultades encuentran para mantener un seguimiento de sus logros o participaciones en actividades extracurriculares?
 
 **Para docentes y administradores:**
+
 ¿Cómo monitorean y registran actualmente el desempeño de los estudiantes en las actividades académicas y extracurriculares?
 
 ¿Qué problemas enfrentan para fomentar la participación activa de los estudiantes en eventos comunitarios y proyectos académicos?
