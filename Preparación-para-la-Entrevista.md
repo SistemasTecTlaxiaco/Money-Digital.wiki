@@ -40,6 +40,7 @@
 
 ¿Crees que el sistema puede motivar a los estudiantes a participar más activamente en las clases y en actividades extracurriculares? ¿Por qué?
 
+
 ** Sobre el seguimiento del progreso:
 
 ¿Qué tan útil sería para ti poder generar reportes detallados sobre el desempeño y la participación de los estudiantes?
