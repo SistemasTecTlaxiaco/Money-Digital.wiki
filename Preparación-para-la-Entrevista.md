@@ -1,12 +1,12 @@
 **Sección 1: Preguntas para los  Estudiantes**
 
-** Sobre tu experiencia actual:**
+**Sobre tu experiencia actual:**
 
 ¿Cómo gestionas actualmente tu progreso académico y tu participación en actividades extracurriculares?
 
 ¿Te gustaría que hubiera un sistema que recompensara tus logros y participación? ¿Por qué?
 
-** Sobre la idea del sistema:**
+**Sobre la idea del sistema:**
 
 ¿Cómo te gustaría que fuera la experiencia de uso del Sistema de Recompensas? ¿Qué características te parecerían más útiles?
 
