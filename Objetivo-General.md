@@ -1,3 +1,0 @@
-**Objetivo General del Sistema**
-
-Desarrollar un Sistema de Recompensas Estudiantiles, con la finalidad de fomentar la participación activa y el rendimiento académico de los integrantes del grupo 5BS de la carrera de Ingeniería en Sistemas Computacionales del Instituto Tecnológico de Tlaxiaco, añadiendo así tecnología innovadora y mecanismos de colaboración entre la comunidad estudiantil y la comunidad local.
