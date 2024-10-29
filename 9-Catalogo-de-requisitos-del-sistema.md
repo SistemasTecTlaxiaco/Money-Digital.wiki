@@ -17,7 +17,7 @@
 
 **9.2.1 Diagramas de casos de uso**
 
-
+![Diagrama sin título 1](https://github.com/user-attachments/assets/9321189b-6ab8-44ac-86ba-5ab6c3380e50)
 
 
 **9.2.2 Definición de actores** 
