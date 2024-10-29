@@ -17,44 +17,6 @@
 
 **9.2.1 Diagramas de casos de uso**
 
-+------------------------------------------------+
-|                   Inicio                       |
-+------------------------------------------------+
-               |
-               V
-+------------------------------------------------+
-|   Autenticación de Usuario                     |
-|   - El sistema verifica la identidad           |
-|     del estudiante                             |
-+------------------------------------------------+
-               |
-               V
-+------------------------------------------------+
-|   Gestión de Conectores                        |
-|   - Emisión de conectores de recompensa        |
-|   - Validación de conectores                   |
-+------------------------------------------------+
-               |
-               V
-+------------------------------------------------+
-|   Asignación de Premios                        |
-|   - Selección de premios por parte del         |
-|     estudiante                                 |
-|   - Entrega de premios a través de canales     |
-|     específicos                                |
-+------------------------------------------------+
-               |
-               V
-+------------------------------------------------+
-|   Gestión de Fuentes de Ingreso                |
-|   - Configuración de monetización y fuentes    |
-|     de ingresos                                |
-+------------------------------------------------+
-               |
-               V
-+------------------------------------------------+
-|                   Fin                          |
-+------------------------------------------------+
 
 
 
