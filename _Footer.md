@@ -1,4 +1,5 @@
 **Conflictos Identificados**
+
 **1. Definición de Incentivos para los Estudiantes**
 
 **Descripción del Conflicto:** Hay falta de claridad sobre los tipos de incentivos que resultan más motivadores para los estudiantes del grupo 5BS.
