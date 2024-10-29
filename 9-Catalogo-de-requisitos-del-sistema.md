@@ -14,11 +14,12 @@
 
 * Actualización de Conexiones : Gestionar las conexiones de usuarios en tiempo real para asegurar la emisión de conectores y asignación de recompensas adecuadas.
 
+
 **9.2.1 Diagramas de casos de uso **
 
 
 
-**9.2.2 Definición de actores **
+**9.2.2 Definición de actores** 
 
 * Estudiante : Usuario principal que recibe las recompensas e interactúa con el sistema.
 
