@@ -31,7 +31,7 @@ El objetivo de esta colaboración es incentivar el rendimiento académico y la p
 
 ---
 
-## Comparación de Especificaciones
+## Tabla32 Comparación de Especificaciones
 
 | Aspecto                     | Opción A: Colaboración con Descuentos               | Opción B: Colaboración con Patrocinio de Premios Especiales           |
 |-----------------------------|-----------------------------------------------------|------------------------------------------------------------------------|
