@@ -1,21 +1,58 @@
-**9.1 Requisitos de almacenamiento de información**
+### 9.1 Requisitos de almacenamiento de información
 
-* Seguridad y Autenticación : Solo los usuarios autenticados pueden acceder al sistema, protegiendo la información y asegurando que sea accesible solo para los autorizados.
+#### Seguridad y Autenticación
 
-* Persistencia de Datos : El sistema debe almacenar los datos de recompensas y transacciones, así como la validación de cada conector emitido, garantizando que la información esté disponible para futuras consultas.
+| **Elemento**               | **Descripción**                                                                                                                                                                       |
+|----------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Seguridad y Autenticación** | Solo los usuarios autenticados pueden acceder al sistema, protegiendo la información y asegurando que sea accesible solo para los autorizados.                                     |
 
-**9.2 Requisitos funcionales**
+---
 
-* Registro y Autenticación de Usuarios : Permitir a los usuarios registrarse y autenticarse en el sistema, asegurando su identidad mediante un proceso de validación.
+#### Persistencia de Datos
 
-* Emisión de Recompensas : Generar y validar conectores de recompensas para los estudiantes que cumplen ciertos criterios.
+| **Elemento**               | **Descripción**                                                                                                                                                                       |
+|----------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Persistencia de Datos**   | El sistema debe almacenar los datos de recompensas y transacciones, así como la validación de cada conector emitido, garantizando que la información esté disponible para futuras consultas. |
 
-* Asignación de Premios : Facilitar la asignación de premios a través de canales específicos definidos en el sistema.
+---
 
-* Actualización de Conexiones : Gestionar las conexiones de usuarios en tiempo real para asegurar la emisión de conectores y asignación de recompensas adecuadas.
+### 9.2 Requisitos funcionales
+
+#### Registro y Autenticación de Usuarios
+
+| **Elemento**                            | **Descripción**                                                                                                                                                                           |
+|-----------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Registro y Autenticación de Usuarios** | Permitir a los usuarios registrarse y autenticarse en el sistema, asegurando su identidad mediante un proceso de validación.                                                              |
+
+---
+
+#### Emisión de Recompensas
+
+| **Elemento**                  | **Descripción**                                                                                                                                                                       |
+|-------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Emisión de Recompensas**    | Generar y validar conectores de recompensas para los estudiantes que cumplen ciertos criterios.                                                                                       |
+
+---
+
+#### Asignación de Premios
+
+| **Elemento**                   | **Descripción**                                                                                                                                                                       |
+|--------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Asignación de Premios**       | Facilitar la asignación de premios a través de canales específicos definidos en el sistema.                                                                                           |
+
+---
+
+#### Actualización de Conexiones
+
+| **Elemento**                    | **Descripción**                                                                                                                                                                       |
+|---------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Actualización de Conexiones**  | Gestionar las conexiones de usuarios en tiempo real para asegurar la emisión de conectores y la asignación de recompensas adecuadas.                                                  |
+
+---
 
 
-**9.2.1 Diagramas de casos de uso**
+
+#### 9.2.1 Diagramas de casos de uso
 
 ![1](https://github.com/user-attachments/assets/2e30a0ed-7719-4934-a4a4-c0ca8da2a27f)
 
