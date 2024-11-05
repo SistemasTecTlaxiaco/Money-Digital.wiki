@@ -52,7 +52,7 @@
 
 
 
-#### 9.2.1 Diagramas de casos de uso
+### 9.2.1 Diagramas de casos de uso
 
 ![1](https://github.com/user-attachments/assets/2e30a0ed-7719-4934-a4a4-c0ca8da2a27f)
 
@@ -62,28 +62,89 @@
 
 
 
-**9.2.2 Definición de actores** 
+---
 
-* Estudiante : Usuario principal que recibe las recompensas e interactúa con el sistema.
+### 9.2.2 Definición de actores
 
-* Administrador del Sistema : Gestiona la emisión de recompensas y tiene acceso a la configuración de las reglas de negocio.
+#### Estudiante
 
-* Comunidad : Entidad que se beneficia indirectamente de la participación de estudiantes en actividades.
+| **Actor**        | **Descripción**                                                                                                                                       |
+|------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Estudiante**   | Usuario principal que recibe las recompensas e interactúa con el sistema.                                                                             |
 
-**9.2.3 Casos de uso del sistema**
+---
 
-**Estudiantes del grupo 5BS**: Son los usuarios principales del sistema, quienes acumularán tokens al participar en actividades académicas y/o extracurriculares, de tal modo que podrán canjear estos tokens por recompensas que son válidos en la institución.
+#### Administrador del Sistema
 
-**Docentes y Administradores del Instituto Tecnológico de Tlaxiaco**: Son los responsables de registrar y validar la participación de los estudiantes en actividades que otorgarán tokens.
+| **Actor**                   | **Descripción**                                                                                                                                       |
+|-----------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Administrador del Sistema** | Gestiona la emisión de recompensas y tiene acceso a la configuración de las reglas de negocio.                                                     |
 
-**Comercios locales**: Son las entidades que colaborarán con la plataforma, ofreciendo descuentos o productos a cambio de tokens, promoviendo la integración de la comunidad estudiantil con la economía local.
+---
 
-**9.3 Requisitos no funcionales**
+#### Comunidad
 
-* Usabilidad : El sistema debe ser fácil de usar para estudiantes sin conocimientos técnicos.
+| **Actor**       | **Descripción**                                                                                                                                       |
+|-----------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Comunidad**   | Entidad que se beneficia indirectamente de la participación de estudiantes en actividades.                                                            |
 
-* Disponibilidad : Accesible al menos 95% del tiempo durante horarios académicos.
+---
 
-* Escalabilidad : El sistema debe permitir la inclusión de nuevos usuarios y la expansión de premios y recompensas.
+### 9.2.3 Casos de uso del sistema
 
-* Seguridad : Protección de datos de usuario y validación de transacciones para evitar el uso indebido.
+#### Estudiantes del grupo 5BS
+
+| **Caso de Uso**                   | **Descripción**                                                                                                                                                           |
+|-----------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Estudiantes del grupo 5BS**     | Son los usuarios principales del sistema, quienes acumularán tokens al participar en actividades académicas y/o extracurriculares, y podrán canjear estos tokens por recompensas válidas en la institución. |
+
+---
+
+#### Docentes y Administradores del Instituto Tecnológico de Tlaxiaco
+
+| **Caso de Uso**                                        | **Descripción**                                                                                                                                                       |
+|--------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Docentes y Administradores del Instituto Tecnológico de Tlaxiaco** | Son los responsables de registrar y validar la participación de los estudiantes en actividades que otorgarán tokens.                                                  |
+
+---
+
+#### Comercios locales
+
+| **Caso de Uso**             | **Descripción**                                                                                                                                                           |
+|-----------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Comercios locales**       | Son las entidades que colaborarán con la plataforma, ofreciendo descuentos o productos a cambio de tokens, promoviendo la integración de la comunidad estudiantil con la economía local. |
+
+---
+
+### 9.3 Requisitos no funcionales
+
+#### Usabilidad
+
+| **Requisito No Funcional** | **Descripción**                                                                                                                                                           |
+|----------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Usabilidad**             | El sistema debe ser fácil de usar para estudiantes sin conocimientos técnicos.                                                                                            |
+
+---
+
+#### Disponibilidad
+
+| **Requisito No Funcional** | **Descripción**                                                                                                                                                           |
+|----------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Disponibilidad**         | El sistema debe ser accesible al menos el 95% del tiempo durante horarios académicos.                                                                                     |
+
+---
+
+#### Escalabilidad
+
+| **Requisito No Funcional** | **Descripción**                                                                                                                                                           |
+|----------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Escalabilidad**          | El sistema debe permitir la inclusión de nuevos usuarios y la expansión de premios y recompensas.                                                                         |
+
+---
+
+#### Seguridad
+
+| **Requisito No Funcional** | **Descripción**                                                                                                                                                           |
+|----------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Seguridad**              | Protección de datos de usuario y validación de transacciones para evitar el uso indebido.                                                                                 |
+
