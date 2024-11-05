@@ -1,6 +1,6 @@
-Welcome to the Money-Digital wiki!
+**Welcome to the Money-Digital wiki!**
 
-        **GROUP JAD**
+ **GROUP JAD**
 
 DINERO INTELIGENTE, FUTURO BRILLANTE
 
