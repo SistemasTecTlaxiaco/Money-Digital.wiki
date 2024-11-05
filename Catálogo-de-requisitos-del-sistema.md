@@ -54,9 +54,15 @@
 
 ### 9.2.1 Diagramas de casos de uso
 
+**Diagrama de casos de uso 1**
+
 ![1](https://github.com/user-attachments/assets/2e30a0ed-7719-4934-a4a4-c0ca8da2a27f)
 
+**Diagrama de casos de uso 2**
+
 ![2](https://github.com/user-attachments/assets/1f72ea2f-8d13-4d21-b805-362bb086eea2)
+
+**Diagrama de casos de uso 3**
 
 ![3](https://github.com/user-attachments/assets/dd589042-619d-4347-9a59-d295a71988d6)
 
