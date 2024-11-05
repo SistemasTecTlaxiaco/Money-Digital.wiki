@@ -1,46 +1,22 @@
-# Requisitos de Colaboración en el Sistema de Premios para Estudiantes
-
-## Objetivo de la Colaboración
-El objetivo de esta colaboración es incentivar el rendimiento académico y la participación estudiantil en actividades extracurriculares, al mismo tiempo que se fomenta el reconocimiento de negocios locales que apoyan el desarrollo juvenil en el Instituto Tecnológico de Tlaxiaco.
+¡Claro! Aquí tienes la **Matriz de Rastreabilidad de Objetivos y Requisitos** para el sistema de premios para estudiantes, combinando todo en un solo formato tal como lo has solicitado:
 
 ---
 
-## Opciones de Colaboración
+### **Matriz de Rastreabilidad de Objetivos y Requisitos**
 
-### Opción A: Colaboración con Descuentos
-- **Descripción de la Colaboración**: La empresa ofrece descuentos exclusivos para estudiantes en productos o servicios específicos, disponibles durante el periodo de colaboración.
-- **Visibilidad en el Instituto**: Promoción en el portal del instituto y redes sociales, destacando la oferta especial para estudiantes y el compromiso de la empresa con la educación.
-- **Impacto Directo**: Incremento en el flujo de estudiantes que aprovechan los descuentos.
-- **Duración**: Los descuentos estarán disponibles durante un semestre académico, con posibilidad de renovación.
-- **Beneficio para la Empresa**: Visibilidad sostenida entre la comunidad estudiantil, fortaleciendo su imagen de responsabilidad social.
-- **Requerimiento de Reportes de Impacto**: Reportes trimestrales sobre el uso de los descuentos y el alcance entre los estudiantes.
-- **Costos o Contribución**: La empresa financia los descuentos ofrecidos, sin necesidad de contribución monetaria adicional.
-- **Ejemplos de Implementación**:
-  - 10% de descuento en productos escolares, alimentos o servicios selectos para estudiantes del grupo 5BS.
-
-### Opción B: Colaboración con Patrocinio de Premios Especiales
-- **Descripción de la Colaboración**: La empresa patrocina premios especiales, como el "Estudiante del Mes", que se entregarán en ceremonias o eventos de reconocimiento en el instituto.
-- **Visibilidad en el Instituto**: Reconocimiento en eventos y redes sociales, con una mención especial durante la entrega del premio patrocinado.
-- **Impacto Directo**: Mayor reconocimiento de marca al ser una parte activa en eventos que premian logros académicos.
-- **Duración**: Patrocinio durante un semestre académico, con opción a renovación en cada evento de premiación.
-- **Beneficio para la Empresa**: Impacto positivo en la imagen del negocio como promotor de la educación, mejorando la fidelización de futuros clientes.
-- **Requerimiento de Reportes de Impacto**: Reporte de impacto semestral con métricas de participación y visibilidad del premio.
-- **Costos o Contribución**: La empresa contribuye con una cantidad o premios específicos para cubrir los premios especiales entregados en eventos.
-- **Ejemplos de Implementación**:
-  - Patrocinio del premio "Estudiante del Mes" o reconocimiento especial a estudiantes destacados en actividades extracurriculares, con premios en productos o servicios.
+| **Objetivo / Requisito**                                   | **OBJ–01: Incentivar el rendimiento académico** | **OBJ–02: Fomentar la participación estudiantil en actividades extracurriculares** | **OBJ–03: Promover el reconocimiento de negocios locales** | **OBJ–04: Incrementar la visibilidad de las empresas** | **OBJ–05: Generar beneficios para el instituto y empresas** | **OBJ–06: Asegurar la sostenibilidad a largo plazo** | **OBJ–07: Optimizar el impacto mediante reportes** | **OBJ–08: Promover la accesibilidad de premios/descuentos** |
+|------------------------------------------------------------|-----------------------------------------------|----------------------------------------------------------------------------|----------------------------------------------------------|----------------------------------------------------|------------------------------------------------------|----------------------------------------------------|--------------------------------------------------|----------------------------------------------------|
+| **RI–01: Almacenamiento seguro de la información de estudiantes** | x                                             | x                                                                          | x                                                        | x                                                  | x                                                    | x                                                  | x                                                | x                                                  |
+| **RI–02: Reportes de impacto trimestral**                   | x                                             | x                                                                          | x                                                        | x                                                  | x                                                    | x                                                  | x                                                | x                                                  |
+| **RF–01: Registro de estudiantes para acceso a descuentos**  | x                                             |                                                                          |                                                          |                                                    |                                                      |                                                    |                                                  |                                                    |
+| **RF–02: Confirmación de uso de descuentos**                | x                                             |                                                                          |                                                          |                                                    |                                                      |                                                    |                                                  |                                                    |
+| **RF–03: Gestión de premios y premios especiales**          |                                               | x                                                                        |                                                          |                                                    |                                                      | x                                                  | x                                                | x                                                  |
+| **RF–04: Visibilidad de la empresa en eventos**            |                                               | x                                                                        | x                                                        | x                                                  | x                                                    | x                                                  | x                                                | x                                                  |
+| **RF–05: Gestión de premios en productos o servicios**      |                                               |                                                                          | x                                                        |                                                    | x                                                    | x                                                  | x                                                | x                                                  |
+| **RF–06: Reporte semestral del impacto**                   |                                               |                                                                          | x                                                        |                                                    | x                                                    | x                                                  | x                                                | x                                                  |
+| **RNF–01: Accesibilidad a las promociones**                 | x                                             | x                                                                          | x                                                        | x                                                  | x                                                    | x                                                  | x                                                | x                                                  |
+| **RNF–02: Visibilidad en portales digitales del instituto**| x                                             | x                                                                          | x                                                        | x                                                  | x                                                    | x                                                  | x                                                | x                                                  |
+| **RNF–03: Incremento en la participación estudiantil**      | x                                             | x                                                                          | x                                                        | x                                                  | x                                                    | x                                                  | x                                                | x                                                  |
+| **RNF–04: Gestión de eventos de premiación**                |                                               | x                                                                        | x                                                        | x                                                  | x                                                    | x                                                  | x                                                | x                                                  |
 
 ---
-
-## Tabla32 Comparación de Especificaciones
-
-| Aspecto                     | Opción A: Colaboración con Descuentos               | Opción B: Colaboración con Patrocinio de Premios Especiales           |
-|-----------------------------|-----------------------------------------------------|------------------------------------------------------------------------|
-| **Visibilidad Continua**    | Alta visibilidad en la comunidad estudiantil        | Alta visibilidad en eventos específicos                               |
-| **Inversión Monetaria**     | Baja (financiación de descuentos)                   | Media (contribución en premios o cantidad específica)                 |
-| **Compromiso a Largo Plazo**| Posibilidad de renovación por semestre              | Renovación por evento, enfocada en logros estudiantiles               |
-| **Recompensas para Empresa**| Incremento en ventas y fidelización con descuentos exclusivos | Reputación como promotor de educación, visibilidad en ceremonias |
-
----
-
-Ambas opciones de colaboración permiten a las empresas locales apoyar el desarrollo educativo de los estudiantes mientras obtienen visibilidad y fortalecen su imagen. Las empresas pueden elegir la opción que mejor se alinee con sus objetivos y presupuesto.
-
