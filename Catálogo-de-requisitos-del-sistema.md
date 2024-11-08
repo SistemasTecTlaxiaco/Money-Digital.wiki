@@ -113,7 +113,7 @@
 
 ### 9.2.1 Diagramas de casos de uso
 
-**Diagrama de casos de uso 1**
+**Diagrama de casos de uso**
 
 ![4](https://github.com/user-attachments/assets/fcc749d5-f674-4f1f-8abd-3b05fe20592d)
 
