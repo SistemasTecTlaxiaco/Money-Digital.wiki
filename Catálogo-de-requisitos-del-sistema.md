@@ -153,6 +153,88 @@
 
 ---
 
+### 2.3 Casos de uso del sistema
+
+
+| **Caso de Uso: Registro de Usuario**              | **Descripción**                                                                                                                                                                   |
+|------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Identificador y nombre** | CU–01 Registro de Usuario                                                                                                                                                |
+| **Versión**            | 1.0 (08/11/2024)                                                                                                                                                                 |
+| **Autor**            | Daniel                                                                                                                                                               |
+| **Fuentes**            | Documentación del proyecto                                                                                                                                                       |
+| **Objetivos asociados**| OBJ–01 Gestionar autenticación y registro de usuarios                                                                                                                            |
+| **Requisitos asociados** | RF–01 Registro de usuario                                                                                                                                                |
+| **Descripción**        | Este caso de uso describe el proceso por el cual un usuario se registra en la plataforma para poder acceder a las funcionalidades del sistema.                                  |
+| **Precondición**       | El usuario no debe estar registrado previamente en el sistema.                                                                                                                   |
+| **Secuencia**          | 1. El usuario accede a la pantalla de registro. <br> 2. El sistema solicita los datos del usuario (nombre, correo electrónico, contraseña). <br> 3. El usuario confirma los datos ingresados. <br> 4. El sistema valida y crea la cuenta, enviando una confirmación de registro. |
+| **Poscondición**       | El usuario queda registrado en la plataforma y puede iniciar sesión.                                                                                                            |
+| **Excepciones**        | - Si el usuario ya está registrado, el sistema muestra un mensaje de error. <br> - Si algún dato es inválido, el sistema solicita la corrección.                               |
+| **Rendimiento**        | El sistema debe responder en menos de 3 segundos al validar el registro.                                                                                                         |
+| **Frecuencia esperada** | 10 veces/día                                                                                                                                                                    |
+| **Importancia**        | Alta                                                                                                                                                                             |
+| **Comentarios**        | Es fundamental para permitir el acceso a usuarios nuevos en la plataforma.                                                                                                       |
+
+---
+
+| **Caso de Uso: Emisión de Recompensas**              | **Descripción**                                                                                                                                                                   |
+|------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Identificador y nombre** | CU–02 Emisión de Recompensas                                                                                                                                                |
+| **Versión**            | 1.0 (08/11/2024)                                                                                                                                                                 |
+| **Autor**            | Daniel                                                                                                                                                               |
+| **Fuentes**            | Documentación del proyecto                                                                                                                                                       |
+| **Objetivos asociados**| OBJ–02 Asignar recompensas a los usuarios                                                                                                                                        |
+| **Requisitos asociados** | RF–02 Emisión de recompensas                                                                                                                                             |
+| **Descripción**        | Este caso de uso describe el proceso mediante el cual un administrador otorga recompensas a los usuarios que han cumplido con los requisitos establecidos.                       |
+| **Precondición**       | El usuario debe haber completado actividades o criterios definidos para recibir la recompensa.                                                                                   |
+| **Secuencia**          | 1. El administrador selecciona al usuario. <br> 2. El sistema verifica el cumplimiento de los requisitos. <br> 3. El sistema emite la recompensa. <br> 4. El usuario recibe una notificación de la recompensa obtenida. |
+| **Poscondición**       | La recompensa queda registrada en el perfil del usuario.                                                                                                                         |
+| **Excepciones**        | - Si el usuario no cumple con los requisitos, se muestra un mensaje de error al administrador.                                                                                   |
+| **Rendimiento**        | El sistema debe procesar la emisión en menos de 2 segundos.                                                                                                                      |
+| **Frecuencia esperada** | 20 veces/mes                                                                                                                                                                    |
+| **Importancia**        | Media                                                                                                                                                                            |
+| **Comentarios**        | Facilita la motivación y participación de los usuarios en las actividades de la plataforma.                                                                                       |
+
+---
+
+| **Caso de Uso: Canjeo de Recompensas**              | **Descripción**                                                                                                                                                                   |
+|------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Identificador y nombre** | CU–03 Canje de Recompensas                                                                                                                                               |
+| **Versión**            | 1.0 (08/11/2024)                                                                                                                                                                 |
+| **Autor**            | Daniel                                                                                                                                                               |
+| **Fuentes**            | Documentación del proyecto                                                                                                                                                       |
+| **Objetivos asociados**| OBJ–03 Gestionar el canje de recompensas                                                                                                                                        |
+| **Requisitos asociados** | RF–03 Canje de recompensas                                                                                                                                             |
+| **Descripción**        | Este caso de uso permite al usuario canjear sus recompensas acumuladas por beneficios en los establecimientos afiliados.                                                         |
+| **Precondición**       | El usuario debe tener puntos o tokens suficientes acumulados.                                                                                                                    |
+| **Secuencia**          | 1. El usuario selecciona la recompensa a canjear. <br> 2. El sistema verifica el saldo de puntos. <br> 3. Se genera un comprobante de canje. <br> 4. El usuario recibe el comprobante para usar en el establecimiento. |
+| **Poscondición**       | El saldo de recompensas del usuario se actualiza.                                                                                                                                |
+| **Excepciones**        | - Si el saldo es insuficiente, el sistema muestra un mensaje de error.                                                                                                           |
+| **Rendimiento**        | El sistema debe completar el canje en menos de 3 segundos.                                                                                                                       |
+| **Frecuencia esperada** | 30 veces/día                                                                                                                                                                    |
+| **Importancia**        | Alta                                                                                                                                                                             |
+| **Comentarios**        | Fomenta el uso de la plataforma al ofrecer recompensas tangibles a los usuarios.                                                                                                 |
+
+---
+
+| **Caso de Uso: Consulta de Historial de Recompensas**              | **Descripción**                                                                                                                                                                   |
+|------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Identificador y nombre** | CU–04 Consulta de Historial de Recompensas                                                                                                                                |
+| **Versión**            | 1.0 (08/11/2024)                                                                                                                                                                 |
+| **Autor**            | Daniel                                                                                                                                                               |
+| **Fuentes**            | Documentación del proyecto                                                                                                                                                       |
+| **Objetivos asociados**| OBJ–04 Proporcionar transparencia en el historial de recompensas                                                                                                                 |
+| **Requisitos asociados** | RF–04 Consulta de historial de recompensas                                                                                                                                      |
+| **Descripción**        | Este caso de uso permite al usuario consultar su historial de actividades y recompensas acumuladas en su perfil.                                                                 |
+| **Precondición**       | El usuario debe estar autenticado en el sistema.                                                                                                                                  |
+| **Secuencia**          | 1. El usuario accede a la sección de historial en su perfil. <br> 2. El sistema muestra las actividades y recompensas acumuladas. <br> 3. El usuario puede filtrar resultados por fecha o tipo de actividad. |
+| **Poscondición**       | El usuario obtiene una vista detallada de su historial de recompensas.                                                                                                           |
+| **Excepciones**        | - Si no hay registros, el sistema muestra un mensaje indicando que no hay actividades.                                                                                           |
+| **Rendimiento**        | El sistema debe mostrar el historial en menos de 3 segundos.                                                                                                                     |
+| **Frecuencia esperada** | Diario                                                                                                                                                                          |
+| **Importancia**        | Media                                                                                                                                                                            |
+| **Comentarios**        | Es importante para que el usuario pueda llevar un control de sus logros y recompensas en la plataforma.                                                                          |
+
+---
 
 
 
