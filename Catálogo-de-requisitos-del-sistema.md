@@ -124,57 +124,34 @@
 
 ### 9.2.2 Definición de actores
 
-#### Tabla15 Estudiantes
 
-| **Actor**        | **Descripción**                                                                                                                                       |
-|------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Estudiante**   | Usuario principal que recibe las recompensas e interactúa con el sistema.                                                                             |
-
----
-
-#### Tabla16 Administrador del Sistema
-
-| **Actor**                   | **Descripción**                                                                                                                                       |
-|-----------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Administrador del Sistema** | Gestiona la emisión de recompensas y tiene acceso a la configuración de las reglas de negocio.                                                     |
+|   **ACT-01**    |           **Usuario**                                                                       |
+|-------------|----------------------------------------------------------------------------------------------|
+| **Descripción** | Representa a los usuarios que interactúan con el sistema para solicitar y registrar servicios. |
+| **Comentarios** | Ninguno                                                                                  |
 
 ---
 
-#### Tabla17 Comunidad
-
-| **Actor**       | **Descripción**                                                                                                                                       |
-|-----------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Comunidad**   | Entidad que se beneficia indirectamente de la participación de estudiantes en actividades.                                                            |
-
----
-
-### 9.2.3 Casos de uso del sistema
-
-#### Tabla18 Estudiantes del grupo 5BS
-
-| **Caso de Uso**                   | **Descripción**                                                                                                                                                           |
-|-----------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Estudiantes del grupo 5BS**     | Son los usuarios principales del sistema, quienes acumularán tokens al participar en actividades académicas y/o extracurriculares, y podrán canjear estos tokens por recompensas válidas en la institución. |
+| **ACT-02**       | **Administrador**                                                                                  |
+|-------------|----------------------------------------------------------------------------------------------|
+| **Descripción** | Persona que gestiona las actividades del sistema y asigna tareas a los usuarios.        |
+| **Comentarios** | Ninguno                                                                                  |
 
 ---
 
-#### Tabla19 Docentes y Administradores del Instituto Tecnológico de Tlaxiaco
-
-| **Caso de Uso**                                        | **Descripción**                                                                                                                                                       |
-|--------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Docentes y Administradores del Instituto Tecnológico de Tlaxiaco** | Son los responsables de registrar y validar la participación de los estudiantes en actividades que otorgarán tokens.                                                  |
-
----
-
-#### Tabla20 Comercios locales
-
-| **Caso de Uso**             | **Descripción**                                                                                                                                                           |
-|-----------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Comercios locales**       | Son las entidades que colaborarán con la plataforma, ofreciendo descuentos o productos a cambio de tokens, promoviendo la integración de la comunidad estudiantil con la economía local. |
+| **ACT-03**       | **Prestador de Servicios**                                                                                  |
+|-------------|----------------------------------------------------------------------------------------------|
+| **Descripción** | Representa a los proveedores que ejecutan servicios solicitados por los usuarios.        |
+| **Comentarios** | Ninguno                                                                                  |
 
 ---
 
+| **ACT-04**       | **Administrador del Sistema**                                                                                  |
+|-------------|----------------------------------------------------------------------------------------------|
+| **Descripción** | Responsable de la supervisión y verificación de la identificación de los usuarios en el sistema. |
+| **Comentarios** | Ninguno                                                                                  |
 
+---
 
 
 
@@ -182,33 +159,49 @@
 
 ### 9.3 Requisitos no funcionales
 
-#### Tabla21 Usuabilidad
 
-| **Requisito No Funcional** | **Descripción**                                                                                                                                                           |
-|----------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Usuabilidad**             | El sistema debe ser fácil de usar para estudiantes sin conocimientos técnicos.                                                                                            |
-
----
-
-#### Tabla22 Disponibilidad
-
-| **Requisito No Funcional** | **Descripción**                                                                                                                                                           |
-|----------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Disponibilidad**         | El sistema debe ser accesible al menos el 95% del tiempo durante horarios académicos.                                                                                     |
+| **RNF-01**                | Seguridad de Datos                       |
+|---------------------------|------------------------------------------|
+| **Objetivos Asociados**   | OBJ–04: Identificar y verificar usuarios |
+| **Requisitos Asociados**  | Autenticación segura de usuarios, encriptación de datos personales |
+| **Descripción**           | El sistema debe proteger los datos personales de estudiantes mediante protocolos de encriptación y garantizar que solo usuarios válidos puedan acceder. |
+| **Comentarios**           | Implementar autenticación multifactor y encriptación SSL/TLS para datos en tránsito y almacenamiento seguro. |
 
 ---
 
-#### Tabla23 Escalabilidad
-
-| **Requisito No Funcional** | **Descripción**                                                                                                                                                           |
-|----------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Escalabilidad**          | El sistema debe permitir la inclusión de nuevos usuarios y la expansión de premios y recompensas.                                                                         |
+| **RNF-02**                | Experiencia de Usuario                   |
+|---------------------------|------------------------------------------|
+| **Objetivos Asociados**   | OBJ–01: Gestionar el registro de actividades, OBJ–07: Verificar y mostrar detalles de actividades |
+| **Requisitos Asociados**  | Diseño de interfaz amigable, accesible y adaptable a diferentes dispositivos |
+| **Descripción**           | La interfaz debe ser clara, fácil de usar y accesible para estudiantes en dispositivos móviles y de escritorio. |
+| **Comentarios**           | Debe cumplir con estándares de accesibilidad web (WCAG) y estar optimizada para navegadores populares. |
 
 ---
 
-#### Tabla24 Seguridad
+| **RNF-03**                | Disponibilidad                          |
+|---------------------------|------------------------------------------|
+| **Objetivos Asociados**   | OBJ–06: Registrar estado y mantenimiento de servicios |
+| **Requisitos Asociados**  | Sistema disponible al menos el 95% del tiempo, con tiempos de mantenimiento planificados |
+| **Descripción**           | El sistema debe estar operativo la mayor parte del tiempo, con ventanas de mantenimiento programadas en horarios no pico. |
+| **Comentarios**           | Utilizar un sistema de respaldo para minimizar interrupciones en el servicio. |
 
-| **Requisito No Funcional** | **Descripción**                                                                                                                                                           |
-|----------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Seguridad**              | Protección de datos de usuario y validación de transacciones para evitar el uso indebido.                                                                                 |
+---
+
+| **RNF-04**                | Rendimiento                             |
+|---------------------------|------------------------------------------|
+| **Objetivos Asociados**   | OBJ–03: Clasificar servicios y actividades |
+| **Requisitos Asociados**  | El sistema debe responder en menos de 15 segundos bajo carga estándar de usuarios |
+| **Descripción**           | El sistema debe gestionar eficientemente las solicitudes de los usuarios sin retrasos notables, aún en momentos de alta demanda. |
+| **Comentarios**           | Realizar pruebas de carga periódicas y optimizar consultas y almacenamiento de datos. |
+
+---
+
+| **RNF-05**                | Integración con Plataformas Externas     |
+|---------------------------|------------------------------------------|
+| **Objetivos Asociados**   | OBJ–01: Gestionar el registro de actividades, OBJ–02: Gestionar la asignación de actividades |
+| **Requisitos Asociados**  | Compatibilidad con plataformas educativas (ej., MindBox, Google Classroom) para sincronización de datos |
+| **Descripción**           | El sistema debe integrarse con plataformas del instituto para facilitar la validación de asistencia y tareas en tiempo real. |
+| **Comentarios**           | La integración debe ser estable y permitir la actualización automática de datos académicos. |
+
+---
 
