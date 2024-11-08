@@ -1,41 +1,43 @@
 ### 9.1 Requisitos de almacenamiento de información
 
-| **RI-01** |**User Activity Information** |
-|---------------------------|-----------------------------|
-| **Objectives Associated** |**OBJ–01 Manage activity logs**|
-| **Requirements Associated** | RF–01 User registration <br> RF–02 Activity submission <br> RF–05 Review activity history |
-| **Description** | The system must store user activity information, particularly details about logged activities on the platform. |
-| **Specific Data** | - Activity type <br> - Submission timestamp <br> - Associated rewards or tokens <br> - Status of activity (completed, pending, etc.) |
-| **Temporal Interval** | Present only |
-| **Stability** | High |
-| **Comments** | None |
+---
+
+| **RI–01**       | **Información sobre actividades de los usuarios**                |
+|-------------------------------|----------------------------------------------------------|
+| **Objetivos Asociados**       | OBJ–01 Gestionar registros de actividades                |
+| **Requisitos Asociados**      | RF–01 Registro de usuario <br> RF–02 Envío de actividades <br> RF–05 Consulta de historial de actividades |
+| **Descripción**               | El sistema debe almacenar la información relacionada con las actividades de los usuarios, incluyendo detalles sobre las actividades registradas en la plataforma. |
+| **Datos Específicos**         | - Tipo de actividad <br> - Fecha y hora de envío <br> - Recompensas o tokens asociados <br> - Estado de la actividad (completada, pendiente, etc.) |
+| **Intervalo Temporal**        | Solo presente                                            |
+| **Estabilidad**               | Alta                                                     |
+| **Comentarios**               | Ninguno                                                  |
 
 ---
 
+| **RI–02**       | **Información sobre recompensas y transacciones** |
+|-------------------------------|----------------------------------------------------------|
+| **Objetivos Asociados**       | OBJ–03 Gestionar la emisión y seguimiento de recompensas |
+| **Requisitos Asociados**      | RF–03 Emisión de recompensas <br> RF–07 Historial de transacciones <br> RF–08 Canje de recompensas |
+| **Descripción**               | El sistema debe almacenar los datos relacionados con las recompensas emitidas a los usuarios y hacer seguimiento de todas las transacciones realizadas en la plataforma. |
+| **Datos Específicos**         | - Tipo y cantidad de recompensa <br> - Fecha de transacción <br> - Saldo de la cuenta de usuario <br> - Estado del canje |
+| **Intervalo Temporal**        | Solo presente                                            |
+| **Estabilidad**               | Alta                                                     |
+| **Comentarios**               | Los datos deben almacenarse de manera segura para asegurar la trazabilidad de las transacciones |
 
-| **RI–02** | **Reward and Transaction Data** |
-|---------------------------|-------------------------------------------|
-| **Objectives Associated** | **OBJ–03 Manage reward issuance and tracking** |
-| **Requirements Associated** | RF–03 Reward issuance <br> RF–07 Transaction history <br> RF–08 Reward redemption |
-| **Description** | The system should store data related to rewards issued to users and track all transactions conducted within the platform. |
-| **Specific Data** | - Reward type and amount <br> - Transaction date <br> - User account balance <br> - Redemption status |
-| **Temporal Interval** | Present only |
-| **Stability** | High |
-| **Comments** | Data should be securely stored to ensure transaction traceability |
+---
+
+| **RI–03**       | **Información sobre participación en la comunidad**          |
+|-------------------------------|----------------------------------------------------------|
+| **Objetivos Asociados**       | OBJ–04 Fomentar la participación en la comunidad          |
+| **Requisitos Asociados**      | RF–09 Participación en eventos <br> RF–10 Recolección de comentarios <br> RF–11 Contribuciones a la comunidad |
+| **Descripción**               | El sistema debe registrar la participación de los usuarios en eventos comunitarios, así como las contribuciones y comentarios proporcionados. |
+| **Datos Específicos**         | - Nombre y descripción del evento <br> - Estado de participación <br> - Comentarios o retroalimentación de los usuarios <br> - Valoración de la comunidad (si aplica) |
+| **Intervalo Temporal**        | Pasado y presente                                       |
+| **Estabilidad**               | Media                                                   |
+| **Comentarios**               | Los datos pueden ayudar a evaluar el impacto de la plataforma en la participación comunitaria |
 
 ---
 
-| **RI–03** | **Community Engagement Data** |
-|---------------------------|----------------------------------------|
-| **Objectives Associated** | OBJ–04 Enhance community involvement |
-| **Requirements Associated** | RF–09 Event participation <br> RF–10 Feedback collection <br> RF–11 Community contributions |
-| **Description** | The system must track user participation in community events, recording contributions and feedback provided by users. |
-| **Specific Data** | - Event name and description <br> - Participation status <br> - Feedback or comments from users <br> - Community rating (if applicable) |
-| **Temporal Interval** | Past and present |
-| **Stability** | Medium |
-| **Comments** | Data can help evaluate the platform's impact on community engagement |
-
----
 
 
 
