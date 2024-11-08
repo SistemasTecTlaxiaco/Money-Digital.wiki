@@ -111,7 +111,7 @@
 
 
 
-### 2.1 Diagramas de casos de uso
+### 2.1 Diagrama de casos de uso
 
 **Diagrama de casos de uso**
 
