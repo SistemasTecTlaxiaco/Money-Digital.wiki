@@ -1,20 +1,44 @@
 ### 9.1 Requisitos de almacenamiento de información
 
-#### Tabla9 Seguridad y Autenticación
+| **RI-01** |**User Activity Information** |
+|---------------------------|-----------------------------|
+| **Objectives Associated** |**OBJ–01 Manage activity logs**|
+| **Requirements Associated** | RF–01 User registration <br> RF–02 Activity submission <br> RF–05 Review activity history |
+| **Description** | The system must store user activity information, particularly details about logged activities on the platform. |
+| **Specific Data** | - Activity type <br> - Submission timestamp <br> - Associated rewards or tokens <br> - Status of activity (completed, pending, etc.) |
+| **Temporal Interval** | Present only |
+| **Stability** | High |
+| **Comments** | None |
 
-| **Elemento**               | **Descripción**                                                                                                                                                                       |
-|----------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Seguridad y Autenticación** | Solo los usuarios autenticados pueden acceder al sistema, protegiendo la información y asegurando que sea accesible solo para los autorizados.                                     |
+---
+
+
+| **RI–02** | **Reward and Transaction Data** |
+|---------------------------|-------------------------------------------|
+| **Objectives Associated** | **OBJ–03 Manage reward issuance and tracking** |
+| **Requirements Associated** | RF–03 Reward issuance <br> RF–07 Transaction history <br> RF–08 Reward redemption |
+| **Description** | The system should store data related to rewards issued to users and track all transactions conducted within the platform. |
+| **Specific Data** | - Reward type and amount <br> - Transaction date <br> - User account balance <br> - Redemption status |
+| **Temporal Interval** | Present only |
+| **Stability** | High |
+| **Comments** | Data should be securely stored to ensure transaction traceability |
 
 ---
 
-#### Tabla10 Persistencia de Datos
-
-| **Elemento**               | **Descripción**                                                                                                                                                                       |
-|----------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Persistencia de Datos**   | El sistema debe almacenar los datos de recompensas y transacciones, así como la validación de cada conector emitido, garantizando que la información esté disponible para futuras consultas. |
+| **RI–03** | **Community Engagement Data** |
+|---------------------------|----------------------------------------|
+| **Objectives Associated** | OBJ–04 Enhance community involvement |
+| **Requirements Associated** | RF–09 Event participation <br> RF–10 Feedback collection <br> RF–11 Community contributions |
+| **Description** | The system must track user participation in community events, recording contributions and feedback provided by users. |
+| **Specific Data** | - Event name and description <br> - Participation status <br> - Feedback or comments from users <br> - Community rating (if applicable) |
+| **Temporal Interval** | Past and present |
+| **Stability** | Medium |
+| **Comments** | Data can help evaluate the platform's impact on community engagement |
 
 ---
+
+
+
 
 ### 9.2 Requisitos funcionales
 
@@ -52,6 +76,8 @@
 
 
 
+
+
 ### 9.2.1 Diagramas de casos de uso
 
 **Diagrama de casos de uso 1**
@@ -60,6 +86,8 @@
 
 
 ---
+
+
 
 ### 9.2.2 Definición de actores
 
@@ -112,6 +140,12 @@
 | **Comercios locales**       | Son las entidades que colaborarán con la plataforma, ofreciendo descuentos o productos a cambio de tokens, promoviendo la integración de la comunidad estudiantil con la economía local. |
 
 ---
+
+
+
+
+
+
 
 ### 9.3 Requisitos no funcionales
 
