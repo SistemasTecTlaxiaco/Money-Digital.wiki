@@ -83,7 +83,7 @@
 
 ---
 
-| **RF–04** | **Canje de Recompensas** |
+| **RF–04** | **Canjeo de Recompensas** |
 |-------------------------|------------------------------------------|
 | **Requisitos Asociados** | RI–04 Información sobre transacciones de canje |
 | **Descripción**         | El sistema permitirá a los usuarios canjear sus recompensas acumuladas por beneficios específicos en establecimientos afiliados. |
