@@ -1,4 +1,4 @@
-### 9.1 Requisitos de almacenamiento de información
+### 1. Requisitos de almacenamiento de información
 
 ---
 
@@ -42,7 +42,7 @@
 
 
 
-### 9.2 Requisitos funcionales
+### 2. Requisitos funcionales
 
 
 | **RF–01** | **Alta de Usuario** |
@@ -111,7 +111,7 @@
 
 
 
-### 9.2.1 Diagramas de casos de uso
+### 2.1 Diagramas de casos de uso
 
 **Diagrama de casos de uso**
 
@@ -122,7 +122,7 @@
 
 
 
-### 9.2.2 Definición de actores
+### 2.2 Definición de actores
 
 
 |   **ACT-01**    |           **Usuario**                                                                       |
@@ -157,7 +157,7 @@
 
 
 
-### 9.3 Requisitos no funcionales
+### 3. Requisitos no funcionales
 
 
 | **RNF-01**                | Seguridad de Datos                       |
