@@ -71,7 +71,7 @@
 
 ---
 
-| **RF–03**               | **Edición de Datos del usuario**|
+| **RF–03**               | **Edición de Datos del Usuario**|
 |-------------------------|-----------------------------------------------------------------------------------------------------------|
 | **Campo**               | **Descripción**                                                                                           |
 | **Objetivos Asociados** | OBJ–03 Gestionar la actualización de información de los usuarios                                          |
