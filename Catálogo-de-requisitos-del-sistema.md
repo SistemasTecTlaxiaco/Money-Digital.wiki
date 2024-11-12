@@ -214,7 +214,7 @@
 
 | **Caso de Uso: Baja de Usuario**                | **Descripción**                                                                                                                                                            |
 |--------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Identificador y nombre** | CU–02 Baja de Estudiante                                                                                                                                                  |
+| **Identificador y nombre** | CU–02 Baja de Usuario                                                                                                                                                  |
 | **Versión**              | 1.0 (12/11/2024)                                                                                                                                                           |
 | **Autor**                | Daniel                                                                                                                                                                     |
 | **Fuentes**              | Documentación del proyecto                                                                                                                                                 |
