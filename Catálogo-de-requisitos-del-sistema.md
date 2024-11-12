@@ -212,9 +212,51 @@
 
 ---
 
+| **Caso de Uso: Baja de Usuario**                | **Descripción**                                                                                                                                                            |
+|--------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Identificador y nombre** | CU–02 Baja de Estudiante                                                                                                                                                  |
+| **Versión**              | 1.0 (12/11/2024)                                                                                                                                                           |
+| **Autor**                | Daniel                                                                                                                                                                     |
+| **Fuentes**              | Documentación del proyecto                                                                                                                                                 |
+| **Objetivos asociados**  | OBJ–02 Gestionar la eliminación de registros de estudiantes                                                                          |
+| **Requisitos asociados** | RF–02 Baja de Estudiante                                                                                                                                                   |
+| **Descripción**          | Este caso de uso describe el proceso mediante el cual un administrador elimina el registro de un estudiante inactivo del sistema.                                          |
+| **Precondición**         | El estudiante debe estar registrado previamente en el sistema y autorizado para ser eliminado.                                                                             |
+| **Secuencia**            | 1. El administrador accede a la opción de baja de estudiante. <br> 2. El sistema muestra la lista de estudiantes registrados. <br> 3. El administrador selecciona al estudiante para dar de baja. <br> 4. El sistema solicita confirmación de eliminación. <br> 5. El sistema elimina el registro y notifica al administrador. |
+| **Poscondición**         | El estudiante es eliminado del sistema y ya no aparece en la lista de estudiantes.                                                                                         |
+| **Excepciones**          | - Si el estudiante seleccionado no existe, se muestra un mensaje de error. <br> - Si ocurre un error al eliminar el registro, el sistema solicita reintentar el proceso. |
+| **Rendimiento**          | La eliminación del registro debe realizarse en menos de 3 segundos.                                                                                                        |
+| **Frecuencia esperada**  | Mensual, según las necesidades de actualización de estudiantes activos                                                                                                     |
+| **Importancia**          | Media                                                                                                                                                                      |
+| **Comentarios**          | La eliminación debe manejarse con cuidado para evitar la pérdida de información importante.                                                                                |
+
+---
+
+| **Caso de Uso: Edición de Datos de Usuario**                | **Descripción**                                                                                                                                                            |
+|--------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Identificador y nombre** | CU–03 Edición de Datos de Usuario                                                                                                                                         |
+| **Versión**              | 1.0 (12/11/2024)                                                                                                                                                           |
+| **Autor**                | Daniel                                                                                                                                                                     |
+| **Fuentes**              | Documentación del proyecto                                                                                                                                                 |
+| **Objetivos asociados**  | OBJ–03 Mantener la información actualizada de los usuarios                                                                                                                |
+| **Requisitos asociados** | RF–03 Edición de Datos de Usuario                                                                                                                                          |
+| **Descripción**          | Este caso de uso describe el proceso mediante el cual un usuario puede actualizar sus datos personales en el sistema.                                                     |
+| **Precondición**         | El usuario debe estar registrado y autenticado en el sistema.                                                                                                             |
+| **Secuencia**            | 1. El usuario accede a la sección de edición de su perfil. <br> 2. El sistema muestra los datos actuales del usuario. <br> 3. El usuario edita la información deseada. <br> 4. El sistema valida los cambios ingresados. <br> 5. El sistema guarda los cambios y muestra una confirmación de actualización. |
+| **Poscondición**         | Los datos del usuario se actualizan en el sistema y se reflejan en su perfil.                                                                                             |
+| **Excepciones**          | - Si algún dato ingresado es inválido, el sistema solicita corrección. <br> - Si ocurre un error al actualizar, el sistema informa al usuario y solicita reintentar.       |
+| **Rendimiento**          | Los cambios deben reflejarse en el perfil en menos de 3 segundos.                                                                                                         |
+| **Frecuencia esperada**  | Diario, según la necesidad de los usuarios                                                                                                                                |
+| **Importancia**          | Alta                                                                                                                                                                      |
+| **Comentarios**          | La precisión en la edición de datos es clave para mantener la integridad de la información del usuario.                                                                   |
+
+
+---
+
+
 | **Caso de Uso: Emisión de Recompensas**              | **Descripción**                                                                                                                                                                   |
 |------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Identificador y nombre** | CU–02 Emisión de Recompensas                                                                                                                                                |
+| **Identificador y nombre** | CU–04 Emisión de Recompensas                                                                                                                                                |
 | **Versión**            | 1.0 (08/11/2024)                                                                                                                                                                 |
 | **Autor**            | Daniel                                                                                                                                                               |
 | **Fuentes**            | Documentación del proyecto                                                                                                                                                       |
@@ -234,7 +276,7 @@
 
 | **Caso de Uso: Canjeo de Recompensas**              | **Descripción**                                                                                                                                                                   |
 |------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Identificador y nombre** | CU–03 Canje de Recompensas                                                                                                                                               |
+| **Identificador y nombre** | CU–05 Canje de Recompensas                                                                                                                                               |
 | **Versión**            | 1.0 (08/11/2024)                                                                                                                                                                 |
 | **Autor**            | Daniel                                                                                                                                                               |
 | **Fuentes**            | Documentación del proyecto                                                                                                                                                       |
@@ -254,7 +296,7 @@
 
 | **Caso de Uso: Consulta de Historial de Recompensas**              | **Descripción**                                                                                                                                                                   |
 |------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Identificador y nombre** | CU–04 Consulta de Historial de Recompensas                                                                                                                                |
+| **Identificador y nombre** | CU–06 Consulta de Historial de Recompensas                                                                                                                                |
 | **Versión**            | 1.0 (08/11/2024)                                                                                                                                                                 |
 | **Autor**            | Daniel                                                                                                                                                               |
 | **Fuentes**            | Documentación del proyecto                                                                                                                                                       |
