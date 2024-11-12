@@ -58,7 +58,35 @@
 
 ---
 
-| **RF–02** | **Emisión de Recompensas** |
+| **RF–02**               | **Baja de Usuario**                                                                                           |
+|-------------------------|-----------------------------------------------------------------------------------------------------------|
+| **Objetivos Asociados** | OBJ–02 Gestionar la eliminación de usuarios del sistema                                                   |
+| **Requisitos Asociados** | RI–02 Información de usuarios registrados                                                                |
+| **Descripción**         | El sistema deberá permitir la eliminación de registros de estudiantes cuando ya no estén activos en la plataforma. |
+| **Secuencia Normal**        | 1. El administrador accede a la opción de baja de estudiante. <br> 2. El sistema muestra la lista de estudiantes registrados. <br> 3. El administrador selecciona al estudiante a dar de baja. <br> 4. El sistema confirma la eliminación del registro y borra la información del estudiante de la plataforma. |
+| **Excepciones**         | Si el estudiante seleccionado no existe en el sistema, se muestra un mensaje de error indicando que el registro no se encuentra. |
+| **Frecuencia Esperada** | Mensual, según sea necesario |
+| **Estabilidad**         | Media |
+| **Comentarios**         | Esta función debe realizarse con precaución para evitar la pérdida de información importante.             |
+
+---
+
+| **RF–03**               | **Edición de Datosdel usuario**|
+|-------------------------|-----------------------------------------------------------------------------------------------------------|
+| **Campo**               | **Descripción**                                                                                           |
+| **Objetivos Asociados** | OBJ–03 Gestionar la actualización de información de los usuarios                                          |
+| **Requisitos Asociados** | RI–03 Información de usuarios actualizable                                                               |
+| **Descripción**         | El sistema deberá permitir a los usuarios actualizar su información personal, manteniendo los datos al día. |
+| **Secuencia Normal**        | 1. El usuario accede a la sección de edición de perfil. <br> 2. El sistema muestra los datos actuales del usuario. <br> 3. El usuario edita los datos que desea actualizar. <br> 4. El sistema valida los nuevos datos y guarda los cambios. <br> 5. El sistema confirma la actualización exitosa de los datos del usuario. |
+| **Excepciones**         | Si la información ingresada es incorrecta o no cumple con los formatos requeridos, se muestra un mensaje de error y el usuario debe corregirla. |
+| **Frecuencia Esperada** | Diario, según necesidad de los usuarios |
+| **Estabilidad**         | Alta |
+| **Comentarios**         | Es importante que los cambios realizados en los datos no afecten la seguridad ni la integridad del sistema. |
+
+
+---
+
+| **RF–04** | **Emisión de Recompensas** |
 |-------------------------|----------------------------------|
 | **Objetivos Asociados** | OBJ–02 Gestionar las recompensas |
 | **Requisitos Asociados** | RI–02 Información sobre recompensas |
@@ -69,9 +97,10 @@
 | **Estabilidad**         | Alta |
 | **Comentarios**         | Ninguno |
 
+
 ---
 
-| **RF–03** | **Validación de Actividades** |
+| **RF–05** | **Validación de Actividades** |
 |-------------------------|------------------------------|
 | **Requisitos Asociados** | RI–03 Información sobre actividades |
 | **Descripción**         | El sistema debe validar las actividades realizadas por los usuarios y registrarlas en su perfil para la acumulación de recompensas. |
@@ -83,7 +112,7 @@
 
 ---
 
-| **RF–04** | **Canjeo de Recompensas** |
+| **RF–06** | **Canjeo de Recompensas** |
 |-------------------------|------------------------------------------|
 | **Requisitos Asociados** | RI–04 Información sobre transacciones de canje |
 | **Descripción**         | El sistema permitirá a los usuarios canjear sus recompensas acumuladas por beneficios específicos en establecimientos afiliados. |
@@ -95,7 +124,7 @@
 
 ---
 
-| **RF–05** | **Consulta de Historial de Recompensas** |
+| **RF–07** | **Consulta de Historial de Recompensas** |
 |-------------------------|-----------------------------------------------|
 | **Requisitos Asociados** | RI–05 Información sobre historial de recompensas |
 | **Descripción**         | El sistema debe permitir a los usuarios consultar su historial de recompensas y actividades registradas. |
@@ -113,10 +142,17 @@
 
 ### 2.1 Diagrama de casos de uso
 
-**Diagrama de casos de uso**
+**Diagrama de registro de Usuario**
 
-![4](https://github.com/user-attachments/assets/fcc749d5-f674-4f1f-8abd-3b05fe20592d)
+![5](https://github.com/user-attachments/assets/e97c05b2-1db6-4e76-a5e2-4dfbb42155c5)
 
+**Diagrama de Asignacion de Actividades**
+
+![6](https://github.com/user-attachments/assets/754a01c4-7568-400b-88e0-0302bbea8b1b)
+
+**Diagrama de Alta de Actividades por parte del Usuario**
+
+![7](https://github.com/user-attachments/assets/76d0104b-8b0c-4a87-9c4c-1fc28ab23791)
 
 ---
 
