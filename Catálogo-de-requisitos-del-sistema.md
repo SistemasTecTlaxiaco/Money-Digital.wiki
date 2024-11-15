@@ -5,7 +5,7 @@
 | **RI–01**       | **Información sobre actividades de los usuarios**                |
 |-------------------------------|----------------------------------------------------------|
 | **Objetivos Asociados**       | OBJ–01 Gestionar registros de actividades                |
-| **Requisitos Asociados**      | RF–01 Registro de usuario <br> RF–02 Envío de actividades <br> RF–05 Consulta de historial de actividades |
+| **Requisitos Asociados**      | RF–01 Registro de usuario <br> RF–02 Baja de Usuario <br> RF–03 Edicion de datos del usuario |
 | **Descripción**               | El sistema debe almacenar la información relacionada con las actividades de los usuarios, incluyendo detalles sobre las actividades registradas en la plataforma. |
 | **Datos Específicos**         | - Tipo de actividad <br> - Fecha y hora de envío <br> - Recompensas o tokens asociados <br> - Estado de la actividad (completada, pendiente, etc.) |
 | **Intervalo Temporal**        | Solo presente                                            |
