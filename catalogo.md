@@ -174,3 +174,32 @@ Excepciones | Si los datos ingresados no son válidos (por ejemplo, un correo el
 Frecuencia Esperada | Bajo (cuando el usuario desee cambiar sus datos)
 Estabilidad | Alta
 Comentarios | Ninguno
+
+
+
+
+2.2  Definición de Autores
+
+ACT–01 | Estudiante
+-- | --
+Descripción | Usuario principal del sistema que acumula puntos mediante actividades académicas y extracurriculares. También consulta su historial y solicita recompensas.
+Comentarios | Este actor representa a todos los estudiantes registrados en el Tecnológico de Tlaxiaco.
+
+
+ACT–02 | Administrador
+-- | --
+Descripción | Persona responsable de gestionar el sistema, incluyendo usuarios, recompensas y actividades.
+Comentarios | Este actor tiene privilegios avanzados para modificar datos, gestionar el catálogo de recompensas y supervisar el sistema.
+
+
+ACT–03 | Negocio Afiliado
+-- | --
+Descripción | Establecimientos que ofrecen recompensas y validan su canje mediante la plataforma.
+Comentarios | Representa socios comerciales que participan en el programa de recompensas.
+
+
+ACT–04 | Sistema
+-- | --
+Descripción | Plataforma web que permite la gestión de usuarios, actividades y recompensas, asegurando el correcto funcionamiento del programa.
+Comentarios | Funciona como intermediario entre los actores principales para registrar, procesar y mostrar información.
+
