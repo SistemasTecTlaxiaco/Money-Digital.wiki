@@ -74,3 +74,25 @@ Datos Específicos | - Correo electrónico  - Contraseña (encriptada)  - Token 
 Intervalo Temporal | Permanente
 Estabilidad | Alta
 Comentarios | Se deben implementar medidas como cifrado de contraseñas y validación de sesiones.
+
+
+
+
+
+
+2. Requisitos Funcionales
+RF–01 | Alta de Usuario
+-- | --
+Objetivos Asociados | OBJ–01 Gestionar la autenticación de usuarios
+Requisitos Asociados | RI–01 Información sobre usuarios
+Descripción | El sistema deberá permitir el registro de nuevos usuarios, proporcionando un acceso seguro y personalizado a la plataforma.
+Secuencia Normal | 1. El usuario accede a la pantalla de registro.  2. El sistema solicita los datos de identificación del usuario (nombre, correo electrónico, contraseña, etc.).  3. El sistema valida la información proporcionada y crea una cuenta de usuario.  4. El sistema confirma el registro exitoso y proporciona acceso al usuario.
+Excepciones | Si los datos proporcionados son incorrectos o ya existen en el sistema, se muestra un mensaje de error y el usuario debe corregirlos.
+Frecuencia Esperada | Diario
+Estabilidad | Alta
+Comentarios | Ninguno
+
+
+
+
+
