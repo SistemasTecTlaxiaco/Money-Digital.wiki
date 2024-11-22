@@ -203,3 +203,82 @@ ACT–04 | Sistema
 Descripción | Plataforma web que permite la gestión de usuarios, actividades y recompensas, asegurando el correcto funcionamiento del programa.
 Comentarios | Funciona como intermediario entre los actores principales para registrar, procesar y mostrar información.
 
+**CASO DE USO** 
+
+Caso de Uso | Registro de Usuario
+-- | --
+Identificador y nombre | CU–01 Registro de Usuario
+Versión | 1.0 (22/11/2024)
+Autor | Jaczibeth
+Fuentes | Documentación del proyecto, Reuniones de diseño del sistema
+Objetivos asociados | OBJ–01 Gestionar autenticación y registro de usuarios
+Requisitos asociados | RF–01 Alta de usuario
+Descripción | Este caso de uso describe cómo un estudiante se registra en la plataforma para acceder a las funcionalidades del sistema, como acumular puntos y solicitar recompensas.
+Precondición | El usuario no debe estar registrado previamente en el sistema y debe proporcionar información válida.
+Secuencia | 1. El usuario accede a la pantalla de registro.  2. El sistema solicita los datos del usuario (nombre, correo electrónico, contraseña).  3. El usuario confirma los datos ingresados.  4. El sistema valida y crea la cuenta, enviando una confirmación de registro.
+Poscondición | El usuario queda registrado en la plataforma y puede iniciar sesión.
+Excepciones | - Si el usuario ya está registrado, el sistema muestra un mensaje de error.  - Si algún dato es inválido o está incompleto, el sistema solicita la corrección.
+Rendimiento | El sistema debe completar el proceso de registro en menos de 5 segundos bajo condiciones normales.
+Frecuencia esperada | 20 veces/día
+Importancia | Alta
+Comentarios | Este caso de uso es crucial para permitir el acceso a nuevos usuarios y garantizar su interacción con el sistema.
+
+
+
+
+Caso de Uso | Baja de Usuario
+-- | --
+Identificador y nombre | CU–02 Baja de Usuario
+Versión | 1.0 (22/11/2024)
+Autor | Jaczibeth
+Fuentes | Documentación del proyecto, Reuniones de diseño del sistema
+Objetivos asociados | OBJ–02 Gestionar la eliminación de usuarios
+Requisitos asociados | RF–02 Baja de usuario
+Descripción | Este caso de uso describe cómo un administrador puede eliminar a un usuario del sistema.
+Precondición | El usuario debe existir en el sistema y no tener transacciones pendientes.
+Secuencia | 1. El administrador accede al módulo de gestión de usuarios.  2. Selecciona al usuario que desea eliminar.  3. El sistema solicita confirmación de la acción.  4. El sistema elimina al usuario y sus datos asociados.
+Poscondición | El usuario y sus datos quedan eliminados del sistema.
+Excepciones | - Si el usuario tiene transacciones pendientes, el sistema no permite su eliminación.  - Si el usuario no existe, se muestra un error.
+Rendimiento | El sistema debe completar la operación en menos de 5 segundos.
+Frecuencia esperada | 5 veces/mes
+Importancia | Media
+Comentarios | La funcionalidad debe ser manejada con cuidado, ya que elimina permanentemente información del sistema.
+
+
+Caso de Uso | Modificación de Datos del Usuario
+-- | --
+Identificador y nombre | CU–03 Modificación de Datos del Usuario
+Versión | 1.0 (22/11/2024)
+Autor | Jaczibeth
+Fuentes | Documentación del proyecto, Reuniones de diseño del sistema
+Objetivos asociados | OBJ–03 Mantener información actualizada de los usuarios
+Requisitos asociados | RF–03 Modificación de datos de usuario
+Descripción | Este caso de uso describe cómo un usuario o administrador puede actualizar la información del perfil del usuario en el sistema.
+Precondición | El usuario debe estar registrado en el sistema y autenticado.
+Secuencia | 1. El usuario accede a la sección de configuración de perfil.  2. Modifica los datos deseados (nombre, correo electrónico, contraseña, etc.).  3. El sistema valida los cambios y los guarda.
+Poscondición | La información del usuario queda actualizada en el sistema.
+Excepciones | - Si los datos proporcionados son inválidos, el sistema muestra un error y solicita correcciones.  - Si no se tiene permiso para modificar ciertos datos, se informa al usuario.
+Rendimiento | El sistema debe procesar los cambios en menos de 3 segundos.
+Frecuencia esperada | 15 veces/día
+Importancia | Alta
+Comentarios | La funcionalidad permite mantener la información precisa y actualizada, lo que es esencial para el correcto funcionamiento del sistema.
+
+ 
+Caso de Uso | Canje de Recompensas
+-- | --
+Identificador y nombre | CU–04 Canje de Recompensas
+Versión | 1.0 (22/11/2024)
+Autor | Daniel
+Fuentes | Documentación del proyecto, Reuniones con negocios afiliados
+Objetivos asociados | OBJ–04 Incentivar la participación de los estudiantes mediante recompensas
+Requisitos asociados | RF–04 Canjeo de recompensas
+Descripción | Este caso de uso describe cómo un estudiante puede canjear los puntos acumulados por recompensas en los negocios afiliados.
+Precondición | El usuario debe tener puntos suficientes para canjear la recompensa deseada.
+Secuencia | 1. El estudiante accede al catálogo de recompensas.  2. Selecciona la recompensa deseada.  3. El sistema verifica los puntos disponibles.  4. Se confirma el canje y se emite un código o comprobante para el uso en el negocio afiliado.
+Poscondición | Los puntos del usuario se descuentan y la recompensa queda registrada en el sistema como canjeada.
+Excepciones | - Si no hay puntos suficientes, el sistema muestra un mensaje de error.  - Si la recompensa no está disponible, se notifica al usuario.
+Rendimiento | El sistema debe procesar el canje en menos de 5 segundos.
+Frecuencia esperada | 20 veces/día
+Importancia | Alta
+Comentarios | Este caso de uso es esencial para mantener el interés y la participación activa de los estudiantes en el programa.
+
