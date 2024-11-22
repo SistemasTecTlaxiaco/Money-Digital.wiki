@@ -282,3 +282,46 @@ Frecuencia esperada | 20 veces/día
 Importancia | Alta
 Comentarios | Este caso de uso es esencial para mantener el interés y la participación activa de los estudiantes en el programa.
 
+
+
+3. Requisitos no funcionales
+
+RNF-01 | Seguridad de Datos
+-- | --
+Objetivos Asociados | OBJ–04 Garantizar la privacidad y seguridad de los datos de los usuarios
+Requisitos Asociados | Autenticación segura de usuarios, encriptación de datos personales
+Descripción | El sistema debe proteger los datos personales de los usuarios mediante protocolos de encriptación y garantizar que solo usuarios autenticados puedan acceder.
+Comentarios | Implementar autenticación multifactor (MFA) y encriptación SSL/TLS para datos en tránsito y almacenamiento seguro.
+
+
+RNF-02 | Rendimiento del Sistema
+-- | --
+Objetivos Asociados | OBJ–01 Asegurar la eficiencia del sistema durante su operación
+Requisitos Asociados | Procesamiento rápido en registros, modificaciones y bajas
+Descripción | El sistema debe responder en menos de 3 segundos a las solicitudes comunes, como registro de usuarios, modificación de datos y eliminación de usuarios.
+Comentarios | Realizar pruebas de carga para garantizar un tiempo de respuesta estable bajo alta concurrencia.
+
+
+RNF-03 | Disponibilidad del Sistema
+-- | --
+Objetivos Asociados | OBJ–05 Garantizar el acceso continuo al sistema
+Requisitos Asociados | Acceso ininterrumpido a las funcionalidades principales
+Descripción | El sistema debe estar disponible al menos el 99.9% del tiempo, garantizando mínima interrupción durante horarios pico.
+Comentarios | Implementar estrategias de recuperación ante fallos y realizar mantenimientos en horarios de baja actividad.
+
+
+RNF-04 | Usabilidad
+-- | --
+Objetivos Asociados | OBJ–03 Facilitar el uso intuitivo del sistema
+Requisitos Asociados | Interfaces claras y procesos simplificados para los usuarios
+Descripción | El sistema debe contar con una interfaz intuitiva y accesible que permita realizar tareas como registro, modificación y eliminación de usuarios sin necesidad de asistencia técnica.
+Comentarios | Realizar pruebas de usabilidad con usuarios finales y ajustar la interfaz según los resultados obtenidos.
+
+
+RNF-05 | Escalabilidad
+-- | --
+Objetivos Asociados | OBJ–06 Permitir el crecimiento del sistema según las necesidades
+Requisitos Asociados | Soporte para un mayor número de usuarios y funcionalidades
+Descripción | El sistema debe ser capaz de manejar un incremento del 50% en el número de usuarios y operaciones sin disminuir el rendimiento.
+Comentarios | Diseñar la arquitectura del sistema para soportar mayor carga mediante estrategias de escalado horizontal y vertical.
+
