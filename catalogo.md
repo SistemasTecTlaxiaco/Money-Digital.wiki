@@ -268,7 +268,7 @@ Caso de Uso | Canje de Recompensas
 -- | --
 Identificador y nombre | CU–04 Canje de Recompensas
 Versión | 1.0 (22/11/2024)
-Autor | Daniel
+Autor | Jaczibeth
 Fuentes | Documentación del proyecto, Reuniones con negocios afiliados
 Objetivos asociados | OBJ–04 Incentivar la participación de los estudiantes mediante recompensas
 Requisitos asociados | RF–04 Canjeo de recompensas
