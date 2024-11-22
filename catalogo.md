@@ -81,6 +81,7 @@ Comentarios | Se deben implementar medidas como cifrado de contraseñas y valida
 
 
 2. Requisitos Funcionales
+
 RF–01 | Alta de Usuario
 -- | --
 Objetivos Asociados | OBJ–01 Gestionar la autenticación de usuarios
@@ -92,7 +93,24 @@ Frecuencia Esperada | Diario
 Estabilidad | Alta
 Comentarios | Ninguno
 
+RF–02 | Iniciar Sesión
+-- | --
+Objetivos Asociados | OBJ–02 Gestionar la sesión del usuario
+Requisitos Asociados | RI–02 Autenticación de usuarios
+Descripción | El sistema debe permitir a los usuarios registrados iniciar sesión de manera segura en la plataforma utilizando sus credenciales.
+Secuencia Normal | 1. El usuario ingresa su correo electrónico y contraseña en la pantalla de inicio de sesión.  2. El sistema valida las credenciales ingresadas.  3. Si las credenciales son correctas, el sistema permite el acceso a la plataforma.  4. Si las credenciales son incorrectas, el sistema muestra un mensaje de error.
+Excepciones | Si el usuario olvida su contraseña, se le proporciona una opción para restablecerla.
+Frecuencia Esperada | Diario
+Estabilidad | Alta
+Comentarios | Ninguno
 
-
-
-
+RF–03 | Solicitud de Recompensa
+-- | --
+Objetivos Asociados | OBJ–03 Incentivar la participación de los estudiantes
+Requisitos Asociados | RI–03 Información sobre recompensas
+Descripción | El sistema debe permitir a los estudiantes solicitar recompensas, seleccionando de una lista de opciones disponibles, utilizando los puntos acumulados por actividades.
+Secuencia Normal | 1. El estudiante inicia sesión en el sistema.  2. El estudiante consulta las recompensas disponibles.  3. El estudiante selecciona una recompensa y confirma la solicitud.  4. El sistema valida que el estudiante tiene suficientes puntos para realizar el canje.  5. El sistema confirma la solicitud de recompensa.
+Excepciones | Si el estudiante no tiene suficientes puntos, el sistema muestra un mensaje informando que no es posible realizar la solicitud.
+Frecuencia Esperada | Diario
+Estabilidad | Alta
+Comentarios | Ninguno
