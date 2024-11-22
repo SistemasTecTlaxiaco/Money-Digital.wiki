@@ -19,51 +19,40 @@ Estabilidad | Alta
 Comentarios | Incluir un catálogo de recompensas actualizado y una interfaz fácil de usar para el canje.
 
 
-OBJ–04 | Proporcionar transparencia en el historial de actividades
--- | --
-Descripción | Permitir que los usuarios puedan consultar el historial de sus actividades, puntos acumulados y recompensas canjeadas.
-Stabilidad | Media
-Comentarios | Asegurar que los registros sean claros y estén organizados cronológicamente.
+| **Código** | **Objetivo** |
+|------------|--------------|
+| OBJ–04     | Proporcionar transparencia en el historial de actividades |
 
+| **Descripción** | Permitir que los usuarios puedan consultar el historial de sus actividades, puntos acumulados y recompensas canjeadas con un diseño claro, organizado cronológicamente y fácil de interpretar. |
+| **Estabilidad** | Media |
+| **Comentarios** | Asegurar que los registros sean presentados en un formato accesible (ej.: listas o gráficos) para facilitar la comprensión. |
 
-OBJ–05 | Asegurar la disponibilidad y escalabilidad del sistema
--- | --
-Descripción | Diseñar el sistema para garantizar su disponibilidad constante y capacidad de manejar un incremento en el número de usuarios y actividades.
-Stabilidad | Alta
-Comentarios | Considerar soluciones en la nube para escalar según la demanda.
+---
 
+| **Código** | **Objetivo** |
+|------------|--------------|
+| OBJ–05     | Asegurar la disponibilidad y escalabilidad del sistema |
 
-OBJ–06 | Garantizar la protección de los datos personales
--- | --
-Descripción | Implementar medidas de seguridad para proteger los datos personales de los usuarios, asegurando la privacidad y cumplimiento de normativas legales.
-Stabilidad | Alta
-Comentarios | Usar estándares de encriptación y autenticación multifactor para proteger la información.
+| **Descripción** | Diseñar el sistema para garantizar su disponibilidad constante, utilizando soluciones en la nube para escalar según el incremento de usuarios y actividades. |
+| **Estabilidad** | Alta |
+| **Comentarios** | Implementar servicios de alojamiento como AWS, Azure o GCP para gestionar la carga y asegurar la continuidad del servicio. |
 
+---
 
-OBJ–07 | Optimizar la experiencia de usuario
--- | --
-Descripción | Diseñar una interfaz de usuario intuitiva y accesible que permita una navegación eficiente y agradable en la plataforma.
-Estabilidad | Media
-Comentarios | Incluir guías o tutoriales básicos para los nuevos usuarios.
+| **Código** | **Objetivo** |
+|------------|--------------|
+| OBJ–06     | Garantizar la protección de los datos personales |
 
+| **Descripción** | Implementar medidas de seguridad avanzadas, incluyendo encriptación de datos, autenticación multifactor y cumplimiento con normativas legales como la GDPR o leyes locales de protección de datos. |
+| **Estabilidad** | Alta |
+| **Comentarios** | Incorporar prácticas de seguridad como cifrado AES-256 y sesiones seguras (HTTPS) para proteger los datos de los usuarios. |
 
-OBJ–08 | Fomentar la participación en actividades
--- | --
-Descripción | Implementar mecanismos que incentiven a los usuarios a participar en actividades académicas y extracurriculares para acumular puntos.
-Estabilidad | Alta
-Comentarios | Usar notificaciones y recordatorios para informar a los estudiantes sobre nuevas oportunidades.
+---
 
+| **Código** | **Objetivo** |
+|------------|--------------|
+| OBJ–10     | Monitorear el desempeño del sistema |
 
-OBJ–09 | Mantener actualizada la información de recompensas
--- | --
-Descripción | Gestionar un catálogo de recompensas dinámico y actualizado para garantizar que los usuarios encuentren opciones relevantes y atractivas.
-Estabilidad | Alta
-Comentarios | Incluir una sección de recomendaciones basada en las preferencias de los usuarios.
-
-
-OBJ–10 | Monitorear el desempeño del sistema
--- | --
-Descripción | Implementar herramientas de monitoreo para evaluar el rendimiento del sistema y detectar posibles errores o áreas de mejora.
-Estabilidad | Media
-Comentarios | Usar métricas clave como tiempo de respuesta, número de transacciones exitosas y retroalimentación de usuarios.
-
+| **Descripción** | Implementar herramientas de monitoreo en tiempo real para evaluar el rendimiento del sistema y detectar posibles errores o áreas de mejora, basándose en métricas clave como tiempo de respuesta, transacciones exitosas y retroalimentación de usuarios. |
+| **Estabilidad** | Media |
+| **Comentarios** | Usar plataformas como Google Analytics, AWS CloudWatch o Grafana para recopilar y analizar datos de rendimiento. |
