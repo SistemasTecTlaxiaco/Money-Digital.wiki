@@ -114,3 +114,63 @@ Excepciones | Si el estudiante no tiene suficientes puntos, el sistema muestra u
 Frecuencia Esperada | Diario
 Estabilidad | Alta
 Comentarios | Ninguno
+
+
+RF–04 | Consultar Historial de Actividades
+-- | --
+Objetivos Asociados | OBJ–04 Gestionar las actividades del estudiante
+Requisitos Asociados | RI–04 Historial de actividades y recompensas
+Descripción | El sistema debe permitir a los estudiantes consultar un historial detallado de sus actividades y las recompensas obtenidas.
+Secuencia Normal | 1. El estudiante inicia sesión en el sistema.  2. El estudiante selecciona la opción para ver su historial.  3. El sistema muestra una lista de las actividades realizadas, puntos acumulados y recompensas canjeadas.
+Excepciones | Si el estudiante no ha realizado actividades o canjeado recompensas, se muestra un mensaje informando que no hay registros.
+Frecuencia Esperada | Diario
+Estabilidad | Alta
+Comentarios | Ninguno
+
+
+
+RF–05 | Gestionar Usuario (Admin)
+-- | --
+Objetivos Asociados | OBJ–05 Administrar el sistema de usuarios
+Requisitos Asociados | RI–05 Gestión de usuarios
+Descripción | El administrador puede agregar, modificar o eliminar usuarios desde el sistema para gestionar el acceso a la plataforma.
+Secuencia Normal | 1. El administrador inicia sesión en el sistema.  2. El administrador selecciona la opción para agregar, modificar o eliminar un usuario.  3. El sistema valida la acción y realiza la modificación en la base de datos.
+Excepciones | Si el administrador intenta eliminar un usuario con puntos pendientes de canje, el sistema muestra un mensaje advirtiendo sobre la necesidad de resolver el canje antes de eliminar al usuario.
+Frecuencia Esperada | Bajo (cuando se necesite gestionar un usuario)
+Estabilidad | Alta
+Comentarios | Ninguno
+
+
+RF–06 | Gestionar Recompensas (Admin)
+-- | --
+Objetivos Asociados | OBJ–06 Gestionar recompensas para estudiantes
+Requisitos Asociados | RI–06 Recompensas disponibles
+Descripción | El administrador puede agregar, modificar o eliminar recompensas disponibles en el sistema.
+Secuencia Normal | 1. El administrador inicia sesión en el sistema.  2. El administrador selecciona la opción para agregar, modificar o eliminar una recompensa.  3. El sistema valida la acción y actualiza las recompensas disponibles.
+Excepciones | Si una recompensa es eliminada y tiene solicitudes pendientes, el sistema muestra un mensaje informando sobre las solicitudes afectadas.
+Frecuencia Esperada | Bajo (cuando se necesite gestionar una recompensa)
+Estabilidad | Alta
+Comentarios | Ninguno
+
+
+RF–07 | Dar de Baja a Usuario
+-- | --
+Objetivos Asociados | OBJ–01 Gestionar la autenticación de usuarios
+Requisitos Asociados | RI–01 Información sobre usuarios
+Descripción | El sistema debe permitir al administrador eliminar usuarios del sistema. Esta acción eliminará su cuenta y todos los datos asociados, incluyendo el historial de actividades y recompensas.
+Secuencia Normal | 1. El administrador inicia sesión en el sistema.  2. El administrador selecciona la opción de dar de baja a un usuario.  3. El sistema solicita confirmar la acción de eliminación.  4. El administrador confirma la eliminación del usuario.  5. El sistema elimina al usuario y su información asociada del sistema.
+Excepciones | Si el usuario tiene recompensas pendientes de canje o actividades no completadas, el sistema muestra una advertencia antes de proceder con la eliminación.
+Frecuencia Esperada | Bajo (solo cuando se requiera eliminar un usuario)
+Estabilidad | Alta
+Comentarios | Ninguno
+
+RF–08 | Modificar Datos de Usuario
+-- | --
+Objetivos Asociados | OBJ–01 Gestionar la autenticación de usuarios
+Requisitos Asociados | RI–01 Información sobre usuarios
+Descripción | El sistema debe permitir que un administrador o el propio usuario modifiquen los datos de su cuenta (como nombre, correo electrónico, contraseña, etc.). Esta modificación debe ser validada por el sistema antes de realizarse.
+Secuencia Normal | 1. El usuario o administrador inicia sesión en el sistema.  2. El usuario selecciona la opción de modificar sus datos (para el administrador, selecciona el usuario que desea modificar).  3. El sistema solicita la nueva información (nombre, correo electrónico, contraseña, etc.).  4. El sistema valida los datos ingresados.  5. El sistema confirma la modificación exitosa de los datos.
+Excepciones | Si los datos ingresados no son válidos (por ejemplo, un correo electrónico ya registrado), el sistema muestra un mensaje de error y solicita al usuario que ingrese información válida.
+Frecuencia Esperada | Bajo (cuando el usuario desee cambiar sus datos)
+Estabilidad | Alta
+Comentarios | Ninguno
