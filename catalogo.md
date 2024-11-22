@@ -21,7 +21,7 @@ Stabilidad | Media
 Comentarios | Las recompensas deben ser actualizadas periódicamente por el administrador del sistema.
 
 
-RI–03 | Gestión de usuarios: Alta, edición y baja
+RI–03 | Gestión de información de usuarios
 -- | --
 Objetivos Asociados | OBJ–01 Gestionar registros de usuarios
 Requisitos Asociados | RF–01 Registro de usuario  RF–02 Edición de datos del usuario  RF–03 Baja de usuario
