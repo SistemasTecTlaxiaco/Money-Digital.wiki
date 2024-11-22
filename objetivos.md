@@ -45,3 +45,24 @@ Descripción | Diseñar una interfaz de usuario intuitiva y accesible que permit
 Estabilidad | Media
 Comentarios | Incluir guías o tutoriales básicos para los nuevos usuarios.
 
+
+OBJ–08 | Fomentar la participación en actividades
+-- | --
+Descripción | Implementar mecanismos que incentiven a los usuarios a participar en actividades académicas y extracurriculares para acumular puntos.
+Estabilidad | Alta
+Comentarios | Usar notificaciones y recordatorios para informar a los estudiantes sobre nuevas oportunidades.
+
+
+OBJ–09 | Mantener actualizada la información de recompensas
+-- | --
+Descripción | Gestionar un catálogo de recompensas dinámico y actualizado para garantizar que los usuarios encuentren opciones relevantes y atractivas.
+Estabilidad | Alta
+Comentarios | Incluir una sección de recomendaciones basada en las preferencias de los usuarios.
+
+
+OBJ–10 | Monitorear el desempeño del sistema
+-- | --
+Descripción | Implementar herramientas de monitoreo para evaluar el rendimiento del sistema y detectar posibles errores o áreas de mejora.
+Estabilidad | Media
+Comentarios | Usar métricas clave como tiempo de respuesta, número de transacciones exitosas y retroalimentación de usuarios.
+
