@@ -62,3 +62,6 @@ El diseño del sistema persigue los siguientes objetivos:
 
 ![Diagrama de Secuencia](https://github.com/user-attachments/assets/7202cd2b-e108-4f68-b2be-ceb1bfc92eee)
 
+## . Diagrama de Componentes
+
+![Diagrama de Componentes](https://github.com/user-attachments/assets/28b83b4f-e8f1-490c-855c-51a0bfba60d4)
