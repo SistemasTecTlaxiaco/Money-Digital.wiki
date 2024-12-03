@@ -54,3 +54,11 @@ El diseño del sistema persigue los siguientes objetivos:
 3. **Fortalecer la interacción con la comunidad** al promover la participación activa en actividades extracurriculares.
 4. **Proveer una experiencia intuitiva** y segura para los usuarios, mediante tecnologías de última generación.
 
+## 3. Diagrama de clases
+
+![Diagrama de Clase](https://github.com/user-attachments/assets/f89f5fb7-f44b-4851-98bb-0390dee6fd81)
+
+## 4. Diagrama de Secuencia
+
+![Diagrama de Secuencia](https://github.com/user-attachments/assets/7202cd2b-e108-4f68-b2be-ceb1bfc92eee)
+
