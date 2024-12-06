@@ -64,6 +64,15 @@ El diseño del sistema persigue los siguientes objetivos:
 
 ![Diagrama de Secuencia Registro de Usuario drawio](https://github.com/user-attachments/assets/0ae2bbb5-be91-4d14-80c1-45ddbd12153a)
 
+**Diagrama de Secuencia: Baja de Usuario**
+
+![Diagrama de Secuencia Baja de Usuario drawio](https://github.com/user-attachments/assets/ee696175-2053-4ea6-9ca3-232ce8db3cf1)
+
+**Diagrama de Secuencia: Modificación de Datos del Usuario**
+
+![Diagrama de Secuencia Modificación de Datos del Usuario drawio](https://github.com/user-attachments/assets/3a37fd69-f5c6-4362-b36c-e570534b6cc4)
+
+
 **Diagrama de Secuencia: Asignación de Actividades**
 
 ![Diagrama de Secuencia Asignación de actividades drawio](https://github.com/user-attachments/assets/6f57f3f8-63cb-4a86-82b0-d61747eaa55a)
