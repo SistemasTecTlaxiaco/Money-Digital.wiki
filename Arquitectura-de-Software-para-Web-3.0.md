@@ -60,7 +60,18 @@ El diseño del sistema persigue los siguientes objetivos:
 
 ## 4. Diagrama de Secuencia
 
-![Diagrama de Secuencia](https://github.com/user-attachments/assets/7202cd2b-e108-4f68-b2be-ceb1bfc92eee)
+**Diagrama de secuencia: Registro de usuario**
+
+![Diagrama de Secuencia Registro de Usuario drawio](https://github.com/user-attachments/assets/0ae2bbb5-be91-4d14-80c1-45ddbd12153a)
+
+**Diagrama de Secuencia: Asignación de Actividades**
+
+![Diagrama de Secuencia Asignación de actividades drawio](https://github.com/user-attachments/assets/6f57f3f8-63cb-4a86-82b0-d61747eaa55a)
+
+**Diagrama de Secuencia: Alta de Actividades por Parte del Usuario**
+
+![Diagrama de secuencia Alta de Actividades por Parte del Usuario drawio](https://github.com/user-attachments/assets/6efb9304-44da-46c8-bf2b-a5416598d644)
+
 
 ## 5. Diagrama de Componentes
 
