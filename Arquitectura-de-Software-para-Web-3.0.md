@@ -65,3 +65,59 @@ El diseño del sistema persigue los siguientes objetivos:
 ## 5. Diagrama de Componentes
 
 ![Diagrama de Componentes](https://github.com/user-attachments/assets/28b83b4f-e8f1-490c-855c-51a0bfba60d4)
+
+---
+
+### **6. Consideraciones Técnicas**
+
+#### **6.1 Tecnologías:**
+
+El sistema de recompensas para estudiantes hará uso de las siguientes tecnologías:
+
+- **Blockchain**: Se utilizará **Ethereum** como red principal para garantizar un sistema seguro, transparente y descentralizado. Los puntos acumulados por los estudiantes y las transacciones de recompensas estarán registrados en la blockchain, asegurando su integridad y verificabilidad.
+
+- **Contratos inteligentes**: Los contratos serán desarrollados en **Solidity**, el lenguaje nativo de Ethereum. Estos contratos manejarán la lógica principal del sistema, como la asignación de puntos, el registro de actividades y la verificación de transacciones.
+
+- **Lenguajes de desarrollo**:
+  - **Node.js**: Se empleará para construir el backend del sistema, aprovechando su capacidad de manejar operaciones asíncronas y su alto rendimiento para procesar solicitudes como el registro de usuarios, asignación de puntos y generación de actividades.
+  - **Rust**: Utilizado para componentes críticos que requieran alta eficiencia, como la implementación de soluciones de escalabilidad (ej. rollups o validación de grandes volúmenes de transacciones).
+
+- **Base de Datos**: Una base de datos relacional como **PostgreSQL** o **MySQL** para almacenar información de usuarios, actividades, recompensas y sus relaciones con los contratos inteligentes.
+
+#### **6.2 Restricciones:**
+
+- **Limitaciones de gas en Ethereum**: Dado que cada transacción en Ethereum tiene un costo asociado al gas, se optimizarán los contratos inteligentes para minimizar costos y se evaluará la migración parcial a soluciones de capa 2 como **Polygon**.
+
+- **Tiempo de confirmación**: La experiencia del usuario podría verse afectada por los tiempos de validación de la blockchain. Se implementarán mecanismos de retroalimentación en tiempo real (notificaciones de confirmación) para mitigar esta limitación.
+
+- **Escalabilidad**: Si el sistema crece a un volumen considerable de usuarios, se considerará la integración de soluciones de escalabilidad como **Polygon** o **Arbitrum**, que reducen costos y mejoran el rendimiento.
+
+- **Cumplimiento normativo**: La gestión de datos personales de los estudiantes deberá cumplir con normativas como la **Ley Federal de Protección de Datos Personales en Posesión de los Particulares (México)** o regulaciones internacionales como el **GDPR**. Esto incluye asegurar la confidencialidad y uso adecuado de los datos almacenados.
+
+---
+
+### **7. Interfaces Públicas**
+
+#### **Interfaz Web:**
+Se desarrollará una aplicación web accesible desde navegadores modernos que permita a los usuarios:
+- **Alumnos**:
+  - Consultar sus puntos acumulados.
+  - Participar en actividades registradas por docentes.
+  - Canjear recompensas disponibles.
+- **Docentes**:
+  - Registrar actividades académicas que otorguen puntos a los alumnos.
+  - Asignar puntos a los estudiantes por su participación.
+- **Negocios**:
+  - Registrar su catálogo de recompensas.
+  - Validar las transacciones de canje realizadas por los alumnos.
+  
+El diseño será **intuitivo y responsive**, optimizado para dispositivos móviles y de escritorio.
+
+#### **API Pública:**
+El sistema incluirá una API que permita la integración de aplicaciones de terceros. Las funcionalidades incluirán:
+- **Autenticación de usuarios**: Basada en tokens seguros para garantizar que solo los usuarios registrados puedan acceder al sistema.
+- **Registro de transacciones**: Permite registrar actividades, asignar puntos y gestionar el canje de recompensas.
+- **Validación de recompensas**: Proporciona a los negocios la capacidad de confirmar la autenticidad de los canjes mediante un hash único o ID de transacción registrado en la blockchain.
+
+---
+
