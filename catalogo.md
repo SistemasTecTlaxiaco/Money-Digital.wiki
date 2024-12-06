@@ -180,8 +180,26 @@ Comentarios | Ninguno
 
 -----
 
+### 2.1 Diagrama de casos de uso
 
-2.2  Definición de Autores
+**Diagrama de registro de Usuario**
+
+![5](https://github.com/user-attachments/assets/e97c05b2-1db6-4e76-a5e2-4dfbb42155c5)
+
+**Diagrama de Asignacion de Actividades**
+
+![6](https://github.com/user-attachments/assets/754a01c4-7568-400b-88e0-0302bbea8b1b)
+
+**Diagrama de Alta de Actividades por parte del Usuario**
+
+![7](https://github.com/user-attachments/assets/76d0104b-8b0c-4a87-9c4c-1fc28ab23791)
+
+---
+
+
+
+
+2.2  Definición de Actores
 
 ACT–01 | Estudiante
 -- | --
@@ -314,7 +332,7 @@ Descripción | El sistema debe estar disponible al menos el 99.9% del tiempo, ga
 Comentarios | Implementar estrategias de recuperación ante fallos y realizar mantenimientos en horarios de baja actividad.
 
 
-RNF-04 | Usabilidad
+RNF-04 | Usuabilidad
 -- | --
 Objetivos Asociados | OBJ–03 Facilitar el uso intuitivo del sistema
 Requisitos Asociados | Interfaces claras y procesos simplificados para los usuarios
