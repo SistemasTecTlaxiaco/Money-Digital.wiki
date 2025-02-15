@@ -193,10 +193,12 @@ Comentarios | Ninguno
 
 
 **Diagrama de la Gestión de recompensas y Canjeo de tokens**
+
 ![Gestión de recompensas y canjeo de tokens y drawio](https://github.com/user-attachments/assets/f22a99db-9287-4afe-bc19-a68b3921d569)
 
 
 **Diagrama de Administración del sistema** 
+
 ![Administración del sistema drawio](https://github.com/user-attachments/assets/808b496a-dc8d-4f30-b636-2a2174fd0270)
 
 ---
