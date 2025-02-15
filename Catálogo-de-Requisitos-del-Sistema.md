@@ -182,17 +182,22 @@ Comentarios | Ninguno
 
 ### 2.1 Diagrama de casos de uso
 
-**Diagrama de registro de Usuario**
+**Diagrama de Gestión de Usuario**
 
-![5](https://github.com/user-attachments/assets/e97c05b2-1db6-4e76-a5e2-4dfbb42155c5)
+![Diagrama de gestion de usuarios drawio](https://github.com/user-attachments/assets/e84d5367-bcfa-4f54-bb31-e9c271290c08)
 
-**Diagrama de Asignacion de Actividades**
 
-![6](https://github.com/user-attachments/assets/754a01c4-7568-400b-88e0-0302bbea8b1b)
+**Diagrama de Registro de Actividades**
 
-**Diagrama de Alta de Actividades por parte del Usuario**
+![Registro de actividades drawio](https://github.com/user-attachments/assets/2e9f9b22-7194-45c7-9cfe-69980a8303a5)
 
-![7](https://github.com/user-attachments/assets/76d0104b-8b0c-4a87-9c4c-1fc28ab23791)
+
+**Diagrama de la Gestión de recompensas y Canjeo de tokens**
+![Gestión de recompensas y canjeo de tokens y drawio](https://github.com/user-attachments/assets/f22a99db-9287-4afe-bc19-a68b3921d569)
+
+
+**Diagrama de Administración del sistema** 
+![Administración del sistema drawio](https://github.com/user-attachments/assets/808b496a-dc8d-4f30-b636-2a2174fd0270)
 
 ---
 
