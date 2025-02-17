@@ -38,10 +38,10 @@ Comentarios | La blockchain
 **RI–04 | Historia de recompensas canjeadas**
 Atributo | Descripción
 -- | --
-Objetivos Asociados | OBJ–0
-Requisitos Asociados | RF–06 CónsulRF–0
+Objetivos Asociados | OBJ–02
+Requisitos Asociados | RF–06 Cónsulta RF–04
 Descripción | Cada bote de recompensa
-Datos específicos |  Tokens utilizados- Fecha del canj- Establecimiento
+Datos específicos |  Tokens utilizados- Fecha del canjeo- Establecimiento
 Intervalo temporal | Permanente en Blockchain
 Estabilidad | Alta
 Comentarios | Los admininistradores
