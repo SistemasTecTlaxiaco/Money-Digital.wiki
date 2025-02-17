@@ -14,9 +14,9 @@ Comentarios | Se debe garantizar que los accesos sean seguros utilizando autenti
 **RI–02 | Información sobre recompensas disponibles</font></font></strong></h2>**
 Atributo | Descripción
 -- | --
-Objetivos Asociados | OBJ–02 Gestión
-Requisitos Asociados | RF–03 Consulta deDe radiofrecuencia
-Descripción | La en
+Objetivos Asociados | OBJ–02 Gestión de recompensas
+Requisitos Asociados | RF–03 Consulta de radiofrecuencia
+Descripción | La informacion dada debe ser gestionada por el admin y validada por la blockchain.
 Datos específicos | - Nombre- Se requieren tokens- Descripción- Desplegar- Establecimiento
 Intervalo temporal | Variedad
 Estabilidad | Medios de comunicación
@@ -27,9 +27,9 @@ Comentarios | Los admin
 Atributo | Descripción
 -- | --
 Objetivos Asociados | OBJ–02 Registra las actividades realizadas por el estudiante/ docente.
-Requisitos Asociados | RF–04 Registro de actividadesRF–05 C
+Requisitos Asociados | RF–04 Registro de actividades
 Descripción | Información donde se muestran las actividades realizadas y validadas
-Datos específicos | - Hash de la activ- Nombre de la-Fech- Tok-- Es
+Datos específicos | - Hash de la activ- Nombre la actividad y la-Fech- Tokens
 Intervalo temporal | Permanente en Blockchain
 Estabilidad | Alta
 Comentarios | La blockchain 
