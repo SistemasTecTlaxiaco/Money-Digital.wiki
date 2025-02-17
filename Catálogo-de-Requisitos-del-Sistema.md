@@ -1,80 +1,77 @@
-1. Requisitos de Almacenamiento de Información
+**1. Requisitos de Almacenamiento de Información**
 
-RI–01 | Información sobre usuarios registrados
+**RI–01 | Información sobre usuarios registrados**
+Atributo | Descripción
 -- | --
-Objetivos Asociados | OBJ–01 Gestionar registros de usuarios
-Requisitos Asociados | RF–01 Registro de usuario  RF–02 Edición de datos del usuario
-Descripción | El sistema debe almacenar la información personal de los usuarios registrados, asegurando la integridad y seguridad de los datos.
-Datos Específicos | - Nombre completo <br> - Matrícula <br> - Correo electrónico <br>  - Contraseña (encriptada) <br> - Carrera <br> - Semestre
-Intervalo Temporal | Permanente
+Objetivos Asociados | OBJ–01 Gestionar registros de usuarios con autenticación descentralizada
+Requisitos Asociados | RF–01 Registro de usuario   RF–02 Edición de datos del usuario
+Descripción | El sistema debe permitir el registro y autenticación de usuarios mediante una wallet digital (Web 3.0). La información del usuario estará descentralizada y validada en la Blockchain, asegurando su integridad y seguridad sin almacenamiento centralizado de credenciales.
+Datos Específicos | - Dirección de la wallet  - Identificador único en Blockchain  - Rol (docente/estudiante/administrador)  - Tokens disponibles  - Historial de transacciones
+Intervalo Temporal | Permanente (almacenado en Blockchain)
 Estabilidad | Alta
-Comentarios | Se debe garantizar la encriptación de contraseñas y la protección de datos sensibles.
+Comentarios | Se debe garantizar que los accesos sean seguros utilizando autenticación basada en firmas digitales en lugar de contraseñas convencionales.
 
------
-
-RI–02 | Información sobre recompensas disponibles
+**RI–02 | Información sobre recompensas disponibles</font></font></strong></h2>**
+Atributo | Descripción
 -- | --
-Objetivos Asociados | OBJ–02 Gestionar recompensas del sistema
-Requisitos Asociados | RF–03 Consulta de recompensas  RF–04 Canjeo de recompensas
-Descripción | El sistema debe almacenar información detallada sobre las recompensas disponibles para que los usuarios puedan visualizarlas y canjearlas.
-Datos Específicos | - Nombre de la recompensa <br> - Puntos requeridos <br> - Descripción <br> - Disponibilidad <br> - Establecimientos afiliados
-Intervalo Temporal | Variable, según disponibilidad
-Stabilidad | Media
-Comentarios | Las recompensas deben ser actualizadas periódicamente por el administrador del sistema.
+Objetivos Asociados | OBJ–02 Gestión
+Requisitos Asociados | RF–03 Consulta deDe radiofrecuencia
+Descripción | La en
+Datos específicos | - Nombre- Se requieren tokens- Descripción- Desplegar- Establecimiento
+Intervalo temporal | Variedad
+Estabilidad | Medios de comunicación
+Comentarios | Los admin
 
------
 
-RI–03 | Información sobre actividades realizadas por usuarios
+**RI–03 | Información sobre actividades realizadas por usuarios</font></font></strong></h2>**
+Atributo | Descripción
 -- | --
-Objetivos Asociados | OBJ–02 Registrar actividades académicas y extracurriculares
-Requisitos Asociados | RF–04 Registro de actividades  RF–05 Consulta de historial
-Descripción | El sistema debe almacenar información sobre las actividades realizadas por los usuarios, permitiendo registrar, consultar y mantener un historial detallado.
-Datos Específicos | - Nombre de la actividad <br> - Fecha y hora de realización <br> - Puntos obtenidos <br> - Tipo de actividad (académica/extracurricular) <br> - Estado (pendiente/completada)
-Intervalo Temporal | Permanente
+Objetivos Asociados | OBJ–02 Registra las actividades realizadas por el estudiante/ docente.
+Requisitos Asociados | RF–04 Registro de actividadesRF–05 C
+Descripción | Información donde se muestran las actividades realizadas y validadas
+Datos específicos | - Hash de la activ- Nombre de la-Fech- Tok-- Es
+Intervalo temporal | Permanente en Blockchain
 Estabilidad | Alta
-Comentarios | Las actividades deben registrarse automáticamente tras la validación del administrador.
+Comentarios | La blockchain 
 
------
 
-RI–04 | Historial de recompensas canjeadas
+**RI–04 | Historia de recompensas canjeadas**
+Atributo | Descripción
 -- | --
-Objetivos Asociados | OBJ–03 Brindar transparencia en el uso de puntos acumulados
-Requisitos Asociados | RF–06 Consulta de recompensas  RF–07 Canjeo de recompensas
-Descripción | El sistema debe registrar y mantener un historial de recompensas canjeadas por los usuarios, incluyendo detalles relevantes.
-Datos Específicos | - Nombre de la recompensa <br> - Puntos utilizados <br> - Fecha del canje <br> - Establecimiento afiliado asociado
-Intervalo Temporal | Permanente
+Objetivos Asociados | OBJ–0
+Requisitos Asociados | RF–06 CónsulRF–0
+Descripción | Cada bote de recompensa
+Datos específicos |  Tokens utilizados- Fecha del canj- Establecimiento
+Intervalo temporal | Permanente en Blockchain
 Estabilidad | Alta
-Comentarios | El historial debe estar disponible para el usuario y el administrador.
+Comentarios | Los admininistradores
 
------
 
-RI–05 | Información de establecimientos afiliados
+**IR–05 | Información de establecimientos afiliados</font></font></strong></h2>**
+Atributo | Descripción
 -- | --
-Objetivos Asociados | OBJ–04 Gestionar negocios afiliados al sistema de recompensas
-Requisitos Asociados | RF–08 Registro de establecimientos  RF–09 Modificación de establecimientos
-Descripción | El sistema debe almacenar la información de los establecimientos afiliados, asegurando que estén vinculados a las recompensas correspondientes.
-Datos Específicos | - Nombre del establecimiento <br> - Dirección <br> - Contacto (teléfono/correo) <br> - Recompensas asociadas
-Intervalo Temporal | Permanente
+Objetivos Asociados | OBJ–04 Gestionar negocios afiliados de forma segura
+Requisitos Asociados | RF–08 Registro de establecimientos RF–09 Modificación de establecimientos
+Descripción | Los establecimientos afiliados quedan registrados en la Blockchain para garantizar autenticidad y evitar fraudes.
+Datos específicos | - Identificador en Blockchain - Nombre del establecimiento - Dirección - Contacto (teléfono/correo) - Recompensas asociadas
+Intervalo temporal | Permanente en Blockchain
 Estabilidad | Alta
-Comentarios | Los datos deben ser gestionados únicamente por el administrador del sistema.
+Comentarios | Solo los administradores pueden modificar la información de los establecimientos mediante contratos inteligentes.
 
------
 
-RI–06 | Seguridad y autenticación de usuarios
+**RI–06 | Seguridad y autenticación de usuarios**
+Atributo | Descripción
 -- | --
 Objetivos Asociados | OBJ–05 Proteger la información del usuario y evitar accesos no autorizados
-Requisitos Asociados | RF–10 Inicio de sesión  RF–11 Recuperación de contraseña
-Descripción | El sistema debe garantizar la seguridad de las cuentas de usuario mediante un sistema de autenticación robusto.
-Datos Específicos | - Correo electrónico <br> - Contraseña (encriptada) <br> - Token de validación para recuperación de contraseña 
-Intervalo Temporal | Permanente
+Requisitos Asociados | RF–10 Inicio de sesión RF–11 Recuperación de cuenta
+Descripción | La autenticación se realiza mediante wallets y firmas digitales en Blockchain, eliminando la necesidad de almacenar contraseñas centralizadas.
+Datos específicos | - Dirección de la wallet - Token de validación en Blockchain - Registro de transacciones de acceso
+Intervalo temporal | Permanente en Blockchain
 Estabilidad | Alta
-Comentarios | Se deben implementar medidas como cifrado de contraseñas y validación de sesiones.
+Comentarios | Se eliminan contraseñas en favor de autenticación basada en Web 3.0, garantizando mayor seguridad y privacidad.
 
 
------
-
-
-2. Requisitos Funcionales
+**2. Requisitos Funcionales**
 
 RF–01 | Alta de Usuario
 -- | --
