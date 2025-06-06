@@ -1,4 +1,4 @@
-**Back-End**
+**BACK-END**
 
 ----------------
 1. Introducción
@@ -34,9 +34,7 @@ Notificaciones de estado (transacción enviada, confirmada, fallida)
 
 4. Flujos Importantes
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
+
 Flujo / Componente | FLU–01: Registro de Actividades | FLU–02: Canje de Recompensas | FLU–03: Consulta de Historial
 -- | -- | -- | --
 Descripción del Flujo | El docente registra una actividad asociada a uno o más estudiantes. Se validan los datos y se ejecuta el contrato Soroban que asigna XLM. | El estudiante solicita canjear XLM por una recompensa. Se valida el saldo y se transfiere a la cuenta del comercio en Stellar. | El usuario (estudiante/docente) accede a un historial de actividades y transacciones relacionadas.
@@ -50,7 +48,74 @@ Riesgos Potenciales | Errores en validación de datos o firma de TX | Intento de
 Estabilidad del Proceso | Alta | Media–Alta | Alta
 Comentarios | Puede integrarse con módulos de seguimiento docente | Se recomienda interfaz de confirmación en tiempo real | Ideal para auditorías internas y revisión académica
 
-</body></html><!--EndFragment-->
-</body>
-</html>
+--------------
+5. Consideraciones Técnicas
+Costo de transacciones (fees): Se minimiza utilizando cuentas de batch y manejando límites diarios.
 
+Escalabilidad: Compatible con futuros despliegues en sidechains de Stellar o Soroban localnets.
+
+Seguridad: Toda operación sensible se firma con claves criptográficas seguras gestionadas en el servidor.
+
+------------
+![image](https://github.com/user-attachments/assets/658fab5d-cba7-4d15-bcc2-9691625685ab)
+
+![image](https://github.com/user-attachments/assets/8364bec6-413e-4a9a-9d94-212916cbb261)
+
+![image](https://github.com/user-attachments/assets/10186c65-9f04-4db4-b223-f259240d968d)
+
+![image](https://github.com/user-attachments/assets/8da627d3-dd7c-4de7-8605-df909c832b53)
+
+![image](https://github.com/user-attachments/assets/d5e69ff5-5e4a-4fec-8882-b366a7268c96)
+
+![image](https://github.com/user-attachments/assets/85bdc5bd-4fbe-44ef-8fc8-fa4f98071422)
+
+-----------------
+
+**FRONT-END**
+
+----------------
+
+1. Introducción
+El front-end del sistema ofrece una interfaz web amigable e intuitiva para que los usuarios interactúen con la plataforma: registren actividades, consulten sus recompensas en XLM, participen en eventos y canjeen sus incentivos en negocios aliados.
+
+-------
+
+2. Roles y Funcionalidades
+Estudiantes
+Visualizar actividades asignadas
+
+Consultar su saldo de XLM
+
+Canjear recompensas en comercios locales
+
+Ver historial de transacciones
+
+Docentes
+Registrar nuevas actividades
+
+Asignar recompensas a estudiantes
+
+Validar cumplimiento de eventos
+
+Comercios
+Verificar validez de canjes
+
+Confirmar recepción de transacciones
+
+Publicar catálogo de recompensas
+
+---------
+
+![image](https://github.com/user-attachments/assets/a216b4a9-caf8-49d2-b6c2-df990207cfb0)
+
+![image](https://github.com/user-attachments/assets/67cf680a-7f60-4451-bbe2-6cb362473e5a)
+
+![image](https://github.com/user-attachments/assets/04fea314-e109-4332-ad2a-00578d3fd75f)
+
+![image](https://github.com/user-attachments/assets/4cd4a23f-ae71-49a8-b896-6a8062fc7557)
+
+![image](https://github.com/user-attachments/assets/8120f583-a16c-4268-b4dd-8b2f6713a6bb)
+
+![image](https://github.com/user-attachments/assets/2d6e8aeb-994c-4043-a26b-d49977d75f4b)
+
+![image](https://github.com/user-attachments/assets/2c9317f7-87b7-4a04-b7f3-ad0d138a0098)
