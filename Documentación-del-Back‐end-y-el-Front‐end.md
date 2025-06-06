@@ -41,7 +41,7 @@ Descripción del Flujo | El docente registra una actividad asociada a uno o más
 Participantes | Docente, Sistema, Contrato Soroban | Estudiante, Sistema, Comercio, Contrato Soroban | Usuario (estudiante o docente), Sistema
 Blockchain | Stellar (contrato invocado para asignar XLM) | Stellar (contrato ejecuta transferencia de XLM) | Stellar (consulta de hash o ID de transacción)
 Base de datos | Guarda actividad, vínculo con usuario y TX hash | Guarda transacción de canje, ID de comercio y hash de blockchain | Consulta transacciones y actividades registradas
-Contrato Inteligente Involucrado | ✔ Soroban – Asignación de recompensa en XLM | ✔ Soroban – Transferencia de XLM a comercio | ✖ No aplica (solo lectura)
+Contrato Inteligente Involucrado | Soroban – Asignación de recompensa en XLM | Soroban – Transferencia de XLM a comercio |  No aplica (solo lectura)
 Validaciones | Verificación de datos de actividad y autenticidad del docente | Validación de saldo en XLM, existencia de recompensa y validez del comercio | Validación de token de sesión y permisos del usuario
 Resultado Esperado | Actividad registrada, XLM asignado al estudiante, TX confirmada | XLM transferido, recompensa canjeada, comercio notificado | Historial visualizado con detalles y enlaces a Stellar
 Riesgos Potenciales | Errores en validación de datos o firma de TX | Intento de canje sin saldo suficiente o comercio inválido | Saturación de consultas o falta de sincronización
